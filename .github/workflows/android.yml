@@ -42,7 +42,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        api: [29, 35]
+        api: [30, 35]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
@@ -66,3 +66,22 @@ jobs:
         with:
           name: Phone-${{ matrix.api }}
           path: pictures
+  # keeps only the newest unsigned APK and test pictures, on a branch of their own
+  keep:
+    needs: [build, phone]
+    if: always() && needs.build.result == 'success' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: out
+      - env:
+          TOKEN: ${{ github.token }}
+        run: |
+          cd out && git init -q -b builds
+          git config user.name github-actions && git config user.email github-actions@users.noreply.github.com
+          echo "Unsigned test build of $GITHUB_SHA. Do not send this one to phones." > README.md
+          git add -A && git commit -qm "Build of $GITHUB_SHA"
+          git push -qf "https://x-access-token:$TOKEN@github.com/$GITHUB_REPOSITORY" builds

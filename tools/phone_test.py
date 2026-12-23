@@ -48,7 +48,11 @@ if OWN:   # the release copy asks the app's own repository: whatever it answers,
     adb('uninstall',PK);print(adb('install',OWN).decode());adb('shell','am','start','-W','-n',PK+'/.MainActivity');time.sleep(6)
     tap('எனக்காக');tap('அமைப்பு')
     for _ in range(9): adb('shell','input','swipe','500','1500','500','500','250');time.sleep(.6)
-    time.sleep(1);tap('இப்போது பார்');time.sleep(10);s=dump();pic('10-update-check')
+    time.sleep(1)
+    if re.search(r'text="இப்போது பார்[^>]*bounds="\[0,0\]\[0,0\]"',dump()):   # some emulators report no positions after a scroll
+        w,h=map(int,re.search(r'(\d+)x(\d+)',adb('shell','wm','size').decode()).groups());adb('shell','input','tap',str(int(w*.23)),str(int(h*.657)))
+    else: tap('இப்போது பார்')
+    time.sleep(10);s=dump();pic('10-update-check')
     if 'பார்க்கிறது' in s: time.sleep(15);s=dump()
     k=[w for w in ('எதுவும் இல்லை','உங்களிடம் புதிய பதிப்பே','பதிவிறக்கு') if w in s];print('own repository says:',k);assert k,'the update check gave no proper answer'
 print('works on the phone')

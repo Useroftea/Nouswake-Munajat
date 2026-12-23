@@ -1,0 +1,10 @@
+<resources>
+    <string name="app">முனாஜாத்</string>
+    <color name="icon">#B01E2F</color>
+    <color name="paper">#FDF3F3</color>
+    <style name="Munajat" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/paper</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:colorAccent">#B01E2F</item>
+    </style>
+</resources>

@@ -40,6 +40,10 @@ with sync_playwright() as p:
             for n,js in SCREENS:
                 g.evaluate(js+";SCREENS[cur().k](cur());tabs.classList.toggle('off',cur().k=='hello');paintTabs()");look(n)
                 if OUT and w==360 and mode=='grandma': g.evaluate("(()=>{const s=document.querySelector('.scr');if(s)s.style.height='auto'})()");g.screenshot(path=f'{OUT}/fit-{n}.png')
+            for k,i in g.evaluate("Object.entries(NOW).flatMap(([k,x])=>x[0].map(i=>[k,i]))"):       # every dua the home arch can show
+                g.evaluate("([k,i])=>{window.nowList=()=>[i];window.period=()=>k;stack=[{k:'home'}];SCREENS.home()}",[k,i]);look('arch '+k+' '+i)
+                r=g.evaluate("(()=>{const m=document.querySelector('.hero').getBoundingClientRect(),a=m.width<480?.17:.2,o=[];for(const e of document.querySelectorAll('.hero .in>*')){const r=document.createRange();r.selectNodeContents(e);const b=r.getBoundingClientRect();if(b.width&&(b.left<m.left+m.width*a||b.right>m.right-m.width*a||b.top<m.top+m.height*.2||b.bottom>m.bottom+1))o.push(e.tagName+' '+Math.round(b.left)+'-'+Math.round(b.right)+' '+Math.round(b.top-m.top)+'-'+Math.round(b.bottom-m.top)+' of '+Math.round(m.width)+'x'+Math.round(m.height))}return o})()")
+                if r: fail+=len(r);print(w,mode,'arch, touches the stones:',i,*r)
             g.evaluate("said='இணைய இணைப்பு கிடைக்கவில்லை. இணையத்தை இயக்கிவிட்டு மீண்டும் முயலுங்கள்.';S.upd.v='';again()");look('settings, no connection');g.evaluate("S.upd.v='9.9.9'")
             for k in g.evaluate("D.cats.map(c=>c[0])"): g.evaluate("k=>{stack=[{k:'home'},{k:'list',cat:k}];SCREENS.list(cur())}",k);look('list '+k)
             for k in g.evaluate("D.groups.map(c=>c[0])"): g.evaluate("k=>{stack=[{k:'home'},{k:'list',grp:k}];SCREENS.list(cur())}",k);look('list '+k)

@@ -47,7 +47,7 @@ svg.i{width:1.5em;height:1.5em;fill:none;stroke:currentColor;stroke-width:1.75;s
 .hero svg.arch{display:block;width:100%;max-width:30rem;margin:0 auto}
 .hero .in{position:absolute;left:0;right:0;bottom:0;padding:0 21%;display:flex;flex-direction:column;align-items:center;gap:.2rem;max-width:30rem;margin:0 auto;height:56%;justify-content:center}
 .hero .in small{font-size:.95rem;opacity:.9}
-.hero .in b{font-family:Schehera;font-weight:700;font-size:1.65rem;line-height:1.75;max-height:1.75em;overflow:hidden;direction:rtl}
+.hero .in b{font-family:Schehera;font-weight:700;font-size:min(1.65rem,6.7vw);line-height:1.75;white-space:nowrap;direction:rtl}
 .hero .in span{font-family:Arima,Anek;font-weight:600;font-size:1.12rem;line-height:1.35}
 .stone{transform-box:fill-box;transform-origin:center;animation:stone .5s both cubic-bezier(.2,1.3,.4,1)}
 @keyframes stone{from{opacity:0;transform:scale(.3)}}
@@ -270,3 +270,4 @@ input::-webkit-search-cancel-button{display:none}
 @media(max-width:350px){.themes{grid-template-columns:repeat(2,minmax(0,1fr))}.gran #tabs button{font-size:.6rem}}
 .gran .src td{display:block;border-top:0;padding:0}.gran .src td:first-child{border-top:1px solid var(--line);padding-top:.5rem}.gran .src td+td{text-align:left;padding:0 0 .5rem;font-weight:600}
 @media(max-width:370px){.grid{column-gap:.8rem}.grid button{gap:.5rem;font-size:.94rem}.gran .grid button{font-size:1rem}}
+@media(max-width:350px){html:not(.gran) .hero .in span{font-size:.94rem}html:not(.gran) .hero .in small{font-size:.82rem}.hero .in{gap:0}}

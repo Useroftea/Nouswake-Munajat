@@ -54,9 +54,17 @@ const NOW={am:[['morning','sayyid','fatima','afiyah','juwayriya','ilm'],'இந�
  pm:[['evening','evening_age','yadurr','kalimat'],'இந்த மாலையில்','For this evening'],night:[['sleep','kursi','sleep_aslamt','burden'],'இந்த இரவில்','For tonight']};
 function nowList(){const[x]=NOW[period()],k=Math.floor(Date.now()/864e5)%x.length;return[...x.slice(k),...x.slice(0,k)]}
 const inkOn=p=>p=='night'?'#fff':'#3b0b14';
+/* The first words of a dua, as many as the arch can hold. Never stops after a word that leaves the meaning hanging, and never splits "la ilaha illa huwa". */
+const bare=t=>t.replace(/[\u064b-\u0652\u0670]/g,''),HANG=/^(لا|الا|إلا|ان|أن|إن|في|على|من|الذي|لما|ما|لي|لك|بك|و)$/;
+function opening(t){
+  const w=t.replace(/[،.]/g,'').split(/\s+/),b=w.map(bare),k=b.findIndex((x,i)=>x=='لا'&&b[i+1]=='إله'&&b[i+2]=='إلا');
+  let n=k>=0&&k<3?k+4:Math.min(4,w.length);
+  if(!(k>=0&&k<3)){while(n>2&&b.slice(0,n).join(' ').length>18)n--;while(n>1&&HANG.test(b[n-1]))n--}
+  return w.slice(0,n).join(' ');
+}
 function hero(){
   const p=period(),d=byId.get(nowList()[0]);
-  return `<button class="hero press" data-go="now">${arch(p)}<div class="in" style="color:${inkOn(p)}"><small>${NOW[p][1]}</small><b>${d.ar.split(/[\s]+/).slice(0,4).join(' ')}</b><span>${d.tt}</span></div></button>`;
+  return `<button class="hero press" data-go="now">${arch(p)}<div class="in" style="color:${inkOn(p)}"><small>${NOW[p][1]}</small><b>${opening(d.ar)}</b><span>${d.tt}</span></div></button>`;
 }
 
 /* ---------- moving between screens ---------- */

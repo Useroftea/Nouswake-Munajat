@@ -28,8 +28,8 @@ button{background:none;border:0;padding:0;text-align:inherit;cursor:pointer;touc
 svg.i{width:1.5em;height:1.5em;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none;display:block}
 .en{color:var(--soft);font-family:Anek,Noto,sans-serif;font-weight:400}
 
-#view{position:absolute;inset:0;view-transition-name:view}
-.scr{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;padding:var(--top,0px) 0 calc(5.4rem + var(--bot,0px))}
+#view{position:absolute;top:0;right:0;bottom:0;left:0;view-transition-name:view}
+.scr{position:absolute;top:0;right:0;bottom:0;left:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;padding:var(--top,0px) 0 calc(5.4rem + var(--bot,0px))}
 .wrap{padding:0 1.25rem;max-width:44rem;margin:0 auto}
 
 /* tabs */
@@ -37,7 +37,7 @@ svg.i{width:1.5em;height:1.5em;fill:none;stroke:currentColor;stroke-width:1.75;s
 #tabs.off{transform:translateY(110%)}
 #tabs button{flex:1 1 0;overflow:hidden;display:flex;flex-direction:column;align-items:center;gap:.05rem;padding:.3rem 0;font-size:.78rem;color:var(--soft);min-height:3.2rem;min-width:0}
 #tabs .p{display:grid;place-items:center;width:3.6rem;height:1.9rem;border-radius:1rem;position:relative}
-#tabs .p::before{content:"";position:absolute;inset:0;border-radius:inherit;background:var(--tint);transform:scaleX(.3);opacity:0;transition:transform .35s cubic-bezier(.2,1.4,.4,1),opacity .2s}
+#tabs .p::before{content:"";position:absolute;top:0;right:0;bottom:0;left:0;border-radius:inherit;background:var(--tint);transform:scaleX(.3);opacity:0;transition:transform .35s cubic-bezier(.2,1.4,.4,1),opacity .2s}
 #tabs .p svg{position:relative}
 #tabs [aria-current]{color:var(--main);font-weight:600}
 #tabs [aria-current] .p::before{transform:none;opacity:1}
@@ -72,7 +72,7 @@ svg.i{width:1.5em;height:1.5em;fill:none;stroke:currentColor;stroke-width:1.75;s
 .niches{display:flex;gap:.7rem;overflow-x:auto;margin:0 -1.25rem;padding:.2rem 1.25rem .5rem;scroll-snap-type:x proximity;scrollbar-width:none}
 .niches::-webkit-scrollbar,.chips::-webkit-scrollbar,.pager::-webkit-scrollbar{display:none}
 .niche{flex:0 0 8.4rem;scroll-snap-align:center;background:var(--lift);border-radius:5rem 5rem .5rem .5rem;border:.5rem solid var(--s1);border-bottom-width:0;padding:1.7rem .5rem .9rem;text-align:center;min-height:11rem;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:.4rem;position:relative}
-.niche::after{content:"";position:absolute;inset:-.5rem;border-radius:inherit;border:.5rem dashed var(--s2);border-bottom:0;pointer-events:none}
+.niche::after{content:"";position:absolute;top:-.5rem;right:-.5rem;bottom:-.5rem;left:-.5rem;border-radius:inherit;border:.5rem dashed var(--s2);border-bottom:0;pointer-events:none}
 .niche b{font-family:Arima,Anek;font-weight:600;line-height:1.3;font-size:1.02rem}
 .niche .en{font-size:.8rem;display:block;line-height:1.25}
 .niche i{font-style:normal;font-size:1.6rem;font-family:Arima;color:var(--main);line-height:1}
@@ -115,7 +115,7 @@ input::-webkit-search-cancel-button{display:none}
 .sbox input::placeholder{color:var(--soft)}
 
 /* reader */
-.reader{position:absolute;inset:0;display:flex;flex-direction:column;background:var(--bg);padding-top:var(--top,0px);transition:background .5s}
+.reader{position:absolute;top:0;right:0;bottom:0;left:0;display:flex;flex-direction:column;background:var(--bg);padding-top:var(--top,0px);transition:background .5s}
 .rbar{display:flex;align-items:center;padding:.35rem .5rem}
 .rbar .n{flex:1;text-align:center;color:var(--soft);font-size:.95rem}
 .prog{height:3px;background:var(--line)}.prog i{display:block;height:100%;background:var(--main);transform-origin:left;transition:transform .3s}
@@ -151,7 +151,7 @@ input::-webkit-search-cancel-button{display:none}
 @keyframes beat{0%{transform:scale(1)}35%{transform:scale(1.55)}65%{transform:scale(.88)}}
 .count{display:flex;align-items:center;gap:1.1rem;margin:0 0 1.5rem;width:100%}
 .ring{position:relative;width:5.6rem;height:5.6rem;flex:none;display:grid;place-items:center;font-family:Arima;font-size:1.7rem;color:var(--main);border-radius:50%;background:var(--lift)}
-.ring svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+.ring svg{position:absolute;top:0;right:0;bottom:0;left:0;width:100%;height:100%;transform:rotate(-90deg)}
 .ring circle{fill:none;stroke:var(--line);stroke-width:7}.ring circle+circle{stroke:var(--main);stroke-linecap:round;transition:stroke-dashoffset .3s}
 .done .ring{animation:beat .6s}
 
@@ -184,7 +184,7 @@ input::-webkit-search-cancel-button{display:none}
 .foot{text-align:center;color:var(--soft);padding:1.8rem 0 1rem;font-size:.92rem}
 
 /* first run */
-.hello{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:calc(var(--top,0px) + 1rem) 1.5rem calc(1.5rem + var(--bot,0px));overflow-y:auto;text-align:center}
+.hello{position:absolute;top:0;right:0;bottom:0;left:0;display:flex;flex-direction:column;justify-content:center;padding:calc(var(--top,0px) + 1rem) 1.5rem calc(1.5rem + var(--bot,0px));overflow-y:auto;text-align:center}
 .hello .hero{flex:none}
 .hello h1{font-size:2.5rem;color:var(--main);margin-top:.4rem}
 .hello .en{font-size:1rem}
@@ -219,14 +219,14 @@ input::-webkit-search-cancel-button{display:none}
 .step+.acts{border-top:0}
 
 /* sheet, toast, petals */
-#sheet{position:absolute;inset:0;z-index:20;display:flex;align-items:flex-end;background:#0007;animation:fade .25s}
+#sheet{position:absolute;top:0;right:0;bottom:0;left:0;z-index:20;display:flex;align-items:flex-end;background:#0007;animation:fade .25s}
 #sheet[hidden]{display:none}
 #sheet>div{background:var(--bg);width:100%;max-height:85%;overflow-y:auto;border-radius:1.5rem 1.5rem 0 0;padding:1.4rem 1.35rem calc(1.4rem + var(--bot,0px));animation:up .4s cubic-bezier(.2,.9,.3,1)}
 #sheet h2{font-size:1.3rem;margin-bottom:.5rem}
 @keyframes fade{from{opacity:0}}@keyframes up{from{transform:translateY(100%)}}
 #toast{position:absolute;left:50%;top:calc(4.2rem + var(--top,0px));transform:translate(-50%,-2rem);background:var(--ink);color:var(--bg);padding:.65rem 1.2rem;border-radius:2rem;opacity:0;pointer-events:none;transition:.3s cubic-bezier(.2,1.2,.4,1);z-index:30;text-align:center;width:max-content;max-width:88%}
 #toast.on{opacity:1;transform:translate(-50%,0)}
-#petals{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:40}
+#petals{position:absolute;top:0;right:0;bottom:0;left:0;overflow:hidden;pointer-events:none;z-index:40}
 #petals svg{position:absolute;top:-3rem;animation:fall linear both}
 @keyframes fall{0%{transform:translate3d(0,0,0) rotate(0);opacity:0}10%{opacity:1}85%{opacity:1}100%{transform:translate3d(var(--dx),115vh,0) rotate(var(--r));opacity:0}}
 
@@ -239,5 +239,14 @@ input::-webkit-search-cancel-button{display:none}
 @keyframes of{to{opacity:0}}@keyframes nf{from{opacity:0}}
 @keyframes out{to{opacity:0;transform:translateX(-12%)}}@keyframes in{from{opacity:0;transform:translateX(22%)}}
 @keyframes outb{to{opacity:0;transform:translateX(22%)}}@keyframes inb{from{opacity:0;transform:translateX(-12%)}}
+/* the same moves for phones whose browser engine has no view transitions */
+.ef{animation:in .3s both cubic-bezier(.2,.85,.25,1)}.eb{animation:inb .3s both cubic-bezier(.2,.85,.25,1)}.en0{animation:nf .25s both}
+/* older engines have no gap between flex items */
+.nogap .granbtn>*+*,.nogap .badge>*+*{margin-left:.4rem}
+.nogap .find>*+*,.nogap .grid button>*+*,.nogap .niches>*+*,.nogap .row .m>*+*,.nogap .sbox>*+*,.nogap .moods button>*+*{margin-left:.65rem}
+.nogap .bar h1>*+*,.nogap .chips>*+*,.nogap .cta>*+*,.nogap .step>*+*{margin-left:.5rem}
+.nogap .count>*+*,.nogap .sw>*+*,.nogap .size>*+*,.nogap .gl>*+*,.nogap .big>*+*,.nogap .tiles button>*+*{margin-left:1rem}
+.nogap .opts>*,.nogap .moods>*{margin:0 .55rem .55rem 0}
+.nogap .hero .in>*+*{margin-top:.2rem}
 @media(min-width:700px){.grid{grid-template-columns:1fr 1fr 1fr}.gran .grid{grid-template-columns:1fr 1fr}}
 @media(prefers-reduced-motion:reduce){*,::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}#petals{display:none}}

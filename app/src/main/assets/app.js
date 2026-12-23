@@ -73,7 +73,7 @@ function show(dir,from){
     if(from){from.style.viewTransitionName='';const h=view.querySelector('[data-hero]');if(h)h.style.viewTransitionName='hero'}
     if(N)N.awake(v.k=='read');
   };
-  if(!document.startViewTransition||calm){paint();return}
+  if(!document.startViewTransition||calm){paint();const f=view.firstElementChild;if(f&&!calm)f.classList.add(dir=='back'?'eb':dir=='fade'?'en0':'ef');return}
   root.classList.remove('back','fade');if(dir)root.classList.add(dir);
   if(from)from.style.viewTransitionName='hero';
   const t=document.startViewTransition(paint);
@@ -302,6 +302,7 @@ document.addEventListener('click',e=>{
     if(c==n){toast('முடிந்தது. அல்லாஹ் ஏற்றுக்கொள்வானாக');}
   }
 });
+{const f=document.createElement('div');f.style.cssText='display:flex;flex-direction:column;row-gap:1px;position:absolute';f.innerHTML='<i></i><i></i>';document.body.append(f);root.classList.toggle('nogap',f.scrollHeight!=1);f.remove()}
 window.insets=(t,b)=>{root.style.setProperty('--top',t+'px');root.style.setProperty('--bot',b+'px')};
 look();
 if(!S.met)stack=[{k:'hello'}];

@@ -9,13 +9,15 @@ def dump():
     adb('shell','uiautomator','dump','/sdcard/u.xml');return adb('exec-out','cat','/sdcard/u.xml').decode('utf8','replace')
 def tap(text,tries=8):
     for _ in range(tries):
-        for m in re.finditer(r'<node[^>]*?(?:text|content-desc)="([^"]*)"[^>]*?bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',dump()):
+        page=dump()
+        if "isn't responding" in page and text!='Wait' and text!='Close app': tap('Close app',2);continue   # an emulator helper, not this app
+        for m in re.finditer(r'<node[^>]*?(?:text|content-desc)="([^"]*)"[^>]*?bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',page):
             t,a,b,c,d=m.groups();a,b,c,d=map(int,(a,b,c,d))
             if text in t and c>a and d>b: adb('shell','input','tap',str((a+c)//2),str((b+d)//2));time.sleep(1.5);return
         time.sleep(2)
-    pic('stuck');raise SystemExit(f'could not find {text}')
-print(adb('install','-r',APK).decode());adb('logcat','-c')
-adb('shell','am','start','-W','-n',PK+'/.MainActivity');time.sleep(8);pic('1-hello')
+    open(f'{OUT}/stuck.xml','w').write(dump());pic('stuck');raise SystemExit(f'could not find {text}')
+print(adb('install','-r',APK).decode());adb('logcat','-c');time.sleep(20)
+adb('shell','am','start','-W','-n',PK+'/.MainActivity');time.sleep(8);'isn' in dump() and tap('Close app',1) if "isn't responding" in dump() else None;pic('1-hello')
 tap('எனக்காக');pic('2-home')
 tap('கவலை, மனஅழுத்தம்');pic('3-list')
 tap('அல்லாஹ்வே எனக்குப்');pic('4-reader')

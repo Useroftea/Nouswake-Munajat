@@ -132,17 +132,16 @@ public final class MainActivity extends Activity {
         }
         /** Asks GitHub which release is newest. /latest redirects to /tag/v1.2.3, so nothing is downloaded or sent. */
         @JavascriptInterface public void newest(){new Thread(()->{
-            String found="";
+            String found;                          // a version, "none" = nothing newer published, "busy" = GitHub had a problem, "" = no connection
             try{
                 java.net.HttpURLConnection c=(java.net.HttpURLConnection)new java.net.URL(getString(R.string.releases)+"/latest").openConnection();
                 c.setInstanceFollowRedirects(false);c.setRequestMethod("HEAD");c.setConnectTimeout(8000);c.setReadTimeout(8000);
                 c.setRequestProperty("User-Agent","Munajat");
-                String to=c.getHeaderField("Location");c.disconnect();
+                int code=c.getResponseCode();String to=c.getHeaderField("Location");c.disconnect();
                 java.util.regex.Matcher m=java.util.regex.Pattern.compile("/releases/tag/v(\\d+\\.\\d+\\.\\d+)$").matcher(to==null?"":to);
-                if(m.find())found=m.group(1);
-                else if(to!=null&&to.endsWith("/releases"))found="0.0.0";   // reached GitHub, nothing released yet
-            }catch(Exception e){/* offline: the app tries again another day */}
-            js("window.newestIs&&newestIs('"+found+"')");
+                found=m.find()?m.group(1):code==404||to!=null&&to.endsWith("/releases")?"none":"busy";
+            }catch(Exception e){found="";}
+            String r=found;js("window.newestIs&&newestIs('"+r+"')");
         }).start();}
         /** Hands the new APK to the browser; Android then asks before installing it. */
         @JavascriptInterface public void getNew(String v){

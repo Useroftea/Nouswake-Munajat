@@ -71,6 +71,7 @@ function show(dir,from){
     const t=v.k=='read'||v.k=='hello';tabs.classList.toggle('off',t);
     paintTabs();
     if(from){from.style.viewTransitionName='';const h=view.querySelector('[data-hero]');if(h)h.style.viewTransitionName='hero'}
+    if(v.k!='set')said='';
     if(N)N.awake(v.k=='read');
   };
   if(!document.startViewTransition||calm){paint();const f=view.firstElementChild;if(f&&!calm)f.classList.add(dir=='back'?'eb':dir=='fade'?'en0':'ef');return}
@@ -97,16 +98,19 @@ function paintTabs(){
 /* ---------- new versions ---------- */
 const DAY=864e5,num=v=>v.split('.').reduce((a,x)=>a*1000+ +x,0);
 const newer=()=>N&&S.upd.v&&num(S.upd.v)>num(N.version())?S.upd.v:'';
-let asked=false,seeking=false;
+let asked=false,seeking=false,said='';
 function seek(byHand){                                         // once a day by itself, or when the button is pressed
   if(!N||!N.newest||seeking||!byHand&&Date.now()-S.upd.day<DAY)return;
-  asked=!!byHand;seeking=true;N.newest();
+  asked=!!byHand;seeking=true;if(asked)say('பார்க்கிறது…');N.newest();
 }
+const say=t=>{said=t;const e=$('#said');if(e)e.textContent=t};
 window.newestIs=v=>{
   seeking=false;const mine=asked;asked=false;
-  if(!v){if(mine)toast('இணைய இணைப்பு இல்லை. பிறகு முயலுங்கள்');return}
+  if(!v){if(mine)say('இணைய இணைப்பு கிடைக்கவில்லை. இணையத்தை இயக்கிவிட்டு மீண்டும் முயலுங்கள்.');return}
+  if(v=='busy'){if(mine)say('இப்போது பார்க்க முடியவில்லை. சற்று நேரம் கழித்து முயலுங்கள்.');return}
+  if(v=='none'){S.upd={...S.upd,day:Date.now()};save();if(mine)say('இப்போது புதிய பதிப்பு எதுவும் இல்லை.');return}
   const had=newer();S.upd={...S.upd,v,day:Date.now()};save();
-  if(mine)toast(newer()?'புதிய பதிப்பு வந்துள்ளது':'உங்களிடம் புதிய பதிப்பே உள்ளது');
+  if(mine)say(newer()?'':'உங்களிடம் புதிய பதிப்பே உள்ளது.');
   if(newer()!=had&&(cur().k=='home'||cur().k=='set'))again();
 };
 window.noBrowser=()=>toast('பதிவிறக்க உலாவி (browser) தேவை');
@@ -268,7 +272,7 @@ function settings(){
   <div class="set"><h2>${both('துஆ எழுத்து அளவு','Text size')}</h2>${sizer()}</div>
   <div class="set"><h2>${both('ஆதாரத் தரம்','How authentic is it?')}</h2><p class="h">ஒவ்வொரு துஆவிலும் இந்த அடையாளங்களில் ஒன்று இருக்கும்.</p>${Object.entries(GRADE).map(([k,g])=>`<div class="gl"><span class="badge b-${k}">${g[0]}</span><span>${g[2]}${en(`<br>${g[3]}`)}</span></div>`).join('')}</div>
   <div class="set"><h2>${both('உச்சரிப்பைப் பற்றி','About the pronunciation')}</h2><p class="h">தமிழ் எழுத்துகள் அரபு ஒலிகளை முழுமையாகக் காட்ட முடியாது. உதாரணமாக ஸ, ஹ, த ஆகியவை பல அரபு எழுத்துகளைக் குறிக்கும். முடிந்தவரை அரபியைப் பார்த்து ஓதுங்கள்; சரியாக ஓதத் தெரிந்தவரிடம் ஒருமுறை கேட்டுக்கொள்ளுங்கள்.</p></div>
-  ${N&&N.newest?`<div class="set"><h2>${both('புதிய பதிப்பு','Updates')}</h2><p class="h">${newer()?`பதிப்பு ${newer()} வந்துள்ளது. பதிவிறக்கிய பிறகு “நிறுவு” (Install) என்பதை அழுத்துங்கள்.`:'புதிய பதிப்பு வந்தால் ஆப் தானாகவே சொல்லும். இதற்கு மட்டுமே இணையம் தேவை.'}</p><div class="opts">${newer()?updBtn(newer()):`<button class="press" data-seek>இப்போது பார்${en(' Check now')}</button>`}</div></div>`:''}
+  ${N&&N.newest?`<div class="set"><h2>${both('புதிய பதிப்பு','Updates')}</h2><p class="h">${newer()?`பதிப்பு ${newer()} வந்துள்ளது. பதிவிறக்கிய பிறகு “நிறுவு” (Install) என்பதை அழுத்துங்கள்.`:'புதிய பதிப்பு வந்தால் ஆப் தானாகவே சொல்லும். இதற்கு மட்டுமே இணையம் தேவை.'}</p><div class="opts">${newer()?updBtn(newer()):`<button class="press" data-seek>இப்போது பார்${en(' Check now')}</button>`}</div><p id="said" role="status">${said}</p></div>`:''}
   <p class="foot">முனாஜாத் ${N?N.version():''}<br>${D.duas.length} துஆக்கள். துஆக்களைப் படிக்க இணையம் தேவையில்லை.<br>NOUSWAKE</p></div></div>`;
 }
 const sizer=()=>`<div class="size"><button class="ib press" data-size="-1" aria-label="சிறியதாக்கு">${ic('_minus')}</button><span class="demo">رَبِّ زِدْنِي عِلْمًا</span><button class="ib press" data-size="1" aria-label="பெரியதாக்கு">${ic('_plus')}</button></div>`;

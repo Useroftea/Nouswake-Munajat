@@ -1,19 +1,20 @@
 """Installs the APK on a connected phone or emulator, taps through it and saves pictures.
-Usage: python3 tools/phone_test.py app.apk folder"""
+Usage: python3 tools/phone_test.py app.apk folder [release.apk]"""
 import subprocess,sys,time,re,os
-APK,OUT=sys.argv[1:3];os.makedirs(OUT,exist_ok=True)
+APK,OUT=sys.argv[1:3];OWN=sys.argv[3] if len(sys.argv)>3 else None;os.makedirs(OUT,exist_ok=True)
 PK='io.nouswake.munajat'
 def adb(*a,**k): return subprocess.run(['adb',*a],capture_output=True,timeout=420,**k).stdout
 def pic(n): time.sleep(2);open(f'{OUT}/{n}.png','wb').write(adb('exec-out','screencap','-p'))
 def dump():
     adb('shell','uiautomator','dump','/sdcard/u.xml');return adb('exec-out','cat','/sdcard/u.xml').decode('utf8','replace')
-def tap(text,tries=8):
+def tap(text,tries=8,swipe=False):
     for _ in range(tries):
         page=dump()
         if "isn't responding" in page and text!='Wait' and text!='Close app': tap('Close app',2);continue   # an emulator helper, not this app
         for m in re.finditer(r'<node[^>]*?(?:text|content-desc)="([^"]*)"[^>]*?bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',page):
             t,a,b,c,d=m.groups();a,b,c,d=map(int,(a,b,c,d))
             if text in t and c>a and d>b: adb('shell','input','tap',str((a+c)//2),str((b+d)//2));time.sleep(1.5);return
+        if swipe: adb('shell','input','swipe','500','1500','500','500','300')
         time.sleep(2)
     open(f'{OUT}/stuck.xml','w').write(dump());pic('stuck');raise SystemExit(f'could not find {text}')
 print(adb('install','-r',APK).decode());adb('logcat','-c');time.sleep(20)
@@ -44,4 +45,9 @@ open(f'{OUT}/log.txt','w').write('\n'.join(l for l in log.splitlines() if 'chrom
 assert 'FATAL EXCEPTION' not in log,'the app crashed'
 bad=[l for l in log.splitlines() if 'Uncaught' in l and 'chromium' in l];assert not bad,bad
 assert adb('shell','pidof',PK).strip(),'the app is not running'
+if OWN:   # the release copy asks the app's own repository: whatever it answers, it must not blame the connection
+    adb('uninstall',PK);print(adb('install',OWN).decode());adb('shell','am','start','-W','-n',PK+'/.MainActivity');time.sleep(6)
+    tap('எனக்காக');tap('அமைப்பு');tap('இப்போது பார்',14,True);time.sleep(10);s=dump();pic('10-update-check')
+    if 'பார்க்கிறது' in s: time.sleep(15);s=dump()
+    k=[w for w in ('எதுவும் இல்லை','உங்களிடம் புதிய பதிப்பே','பதிவிறக்கு') if w in s];print('own repository says:',k);assert k,'the update check gave no proper answer'
 print('works on the phone')

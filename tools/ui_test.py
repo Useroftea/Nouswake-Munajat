@@ -68,9 +68,11 @@ with sync_playwright() as p:
     g.click('#tabs [data-tab=set]');g.wait_for_timeout(700);g.locator('[data-getnew]').scroll_into_view_if_needed();pic('new-version-settings');wide()
     g=phone('1.10.0','{met:true,gran:true}');assert g.locator('.upd').count()==1;pic('new-version-grandma');wide()
     g=phone('1.9.0','{met:true}');assert g.locator('.upd').count()==0
-    g.click('#tabs [data-tab=set]');g.wait_for_timeout(700);g.click('[data-seek]');g.wait_for_timeout(400);assert 'உங்களிடம்' in g.inner_text('#toast');pic('up-to-date')
-    g=phone('','{met:true}');assert g.locator('.upd').count()==0 and g.evaluate('S.upd.day')==0
-    g=phone('0.0.0','{met:true,favs:["zidni"]}');assert g.locator('.upd').count()==0 and g.evaluate('S.favs.length')==1
+    g.click('#tabs [data-tab=set]');g.wait_for_timeout(700);g.click('[data-seek]');g.wait_for_timeout(400);assert 'உங்களிடம்' in g.inner_text('#said');pic('up-to-date')
+    for reply,words,day in [('','இணைய இணைப்பு',False),('busy','முடியவில்லை',False),('none','எதுவும் இல்லை',True)]:   # each answer has its own message
+        g=phone(reply,'{met:true}');assert g.locator('.upd').count()==0 and bool(g.evaluate('S.upd.day'))==day
+        g.click('#tabs [data-tab=set]');g.wait_for_timeout(700);g.click('[data-seek]');g.wait_for_timeout(400);assert words in g.inner_text('#said'),(reply,g.inner_text('#said'));wide()
+    g=phone('none','{met:true,favs:["zidni"]}');assert g.locator('.upd').count()==0 and g.evaluate('S.favs.length')==1
     b.close()
 assert not errs,errs
 print('all screens fine')

@@ -25,6 +25,10 @@ jobs:
             sdkmanager 'platforms;android-35' 'build-tools;35.0.0'
           fi
       - run: bash gradlew assembleRelease assembleDebug
+      - name: Sign a throwaway copy of the release for the phone test
+        run: |
+          keytool -genkeypair -keystore t.p12 -storetype PKCS12 -storepass testing -alias t -keyalg RSA -dname CN=test
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" sign --ks t.p12 --ks-pass pass:testing --out app/build/outputs/apk/debug/release-for-test.apk app/build/outputs/apk/release/app-release-unsigned.apk
       - run: cp "$ANDROID_HOME/build-tools/35.0.0/lib/apksigner.jar" app/build/outputs/apk/release/
       - uses: actions/upload-artifact@v4
         with:
@@ -60,7 +64,7 @@ jobs:
           arch: x86_64
           profile: pixel_4
           disable-animations: false
-          script: python3 tools/phone_test.py apk/app-debug.apk pictures
+          script: python3 tools/phone_test.py apk/app-debug.apk pictures apk/release-for-test.apk
       - uses: actions/upload-artifact@v4
         if: always()
         with:

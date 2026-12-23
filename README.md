@@ -2,7 +2,7 @@
 
 # முனாஜாத் · Munajat
 
-A Tamil-first dua app for Android, by NOUSWAKE. 237 duas with full tashkil, pronunciation, Tamil and English meanings, who said each one, and how authentic it is. It works offline. The only thing it goes online for is asking GitHub, once a day, whether a newer version is out.
+A Tamil-first dua app for Android, by NOUSWAKE. 285 duas with full tashkil, pronunciation, Tamil and English meanings, who said each one, and how authentic it is. It works offline. The only thing it goes online for is asking GitHub, once a day, whether a newer version is out.
 
 ## Install
 

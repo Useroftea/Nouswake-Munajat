@@ -258,3 +258,4 @@ input::-webkit-search-cancel-button{display:none}
 .upd button{min-height:3rem;padding:.55rem 1.2rem;border-radius:.8rem;font-weight:600;margin-right:.5rem}
 .get,.opts .get{background:var(--main);color:var(--on);border-color:var(--main);font-weight:600}
 .get .en{color:inherit}
+#said{margin-top:.7rem;font-weight:600}#said:empty{display:none}

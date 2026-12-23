@@ -12,6 +12,8 @@ PEOPLE=dict(
  talut_army=('தாலூத்தின் படையினர்','The army of Talut'),disciples=('ஈஸா (அலை) அவர்களின் தோழர்கள்','The disciples of Isa'),prophet_followers=('முந்தைய நபிமார்களைப் பின்பற்றியோர்','Followers of earlier prophets'),
  magicians=('ஈமான் கொண்ட மந்திரவாதிகள்','The magicians who believed'),musa_people=('மூஸா (அலை) அவர்களின் சமூகத்தார்','The people of Musa'),cave_youths=('குகைவாசிகள்','The youths of the Cave'),
  ibad_rahman=('அளவற்ற அருளாளனின் அடியார்கள்','The servants of the Most Merciful'),later_believers=('பின்வந்த முஃமின்கள்','Later generations of believers'),angels=('அர்ஷைச் சுமக்கும் வானவர்கள்','The angels of the Throne'),
+ oppressed=('மக்காவின் ஒடுக்கப்பட்டோர்','The oppressed of Makkah'),truth_hearers=('உண்மையை அறிந்த வேதக்காரர்கள்','Those who recognised the truth'),heights=('அஃராஃப்வாசிகள்','The people of the Heights'),paradise=('சொர்க்கவாசிகள்','The people of Paradise'),pharaoh_man=('ஃபிர்அவ்ன் குடும்பத்தின் முஃமின்','The believer from Pharaoh’s family'),garden_owners=('தோட்டக்காரர்கள்','The owners of the garden'),
+ some_prophet=('முந்தைய நபி ஒருவர்','One of the earlier prophets'),zubayr_told=('நபி (ஸல்); அறிவித்தவர் இப்னு ஸுபைர் (ரலி)','The Prophet ﷺ, told by Ibn az-Zubayr'),
  patient=('பொறுமையாளர்கள்','The patient'),boy_ukhdud=('குழிவாசிகள் வரலாற்றுச் சிறுவன்','The boy in the story of the Trench'),
  asma=('நபி (ஸல்), அஸ்மா பின்த் உமைஸுக்கு (ரலி)','The Prophet ﷺ, to Asma bint Umays'),umm_salama_told=('நபி (ஸல்); அறிவித்தவர் உம்மு ஸலமா (ரலி)','The Prophet ﷺ, told by Umm Salamah'),
  abubakr_taught=('நபி (ஸல்), அபூபக்ருக்கு (ரலி)','The Prophet ﷺ, to Abu Bakr'),aisha_taught=('நபி (ஸல்), ஆயிஷாவுக்கு (ரலி)','The Prophet ﷺ, to Aisha'),aisha_told=('நபி (ஸல்); அறிவித்தவர் ஆயிஷா (ரலி)','The Prophet ﷺ, told by Aisha'),

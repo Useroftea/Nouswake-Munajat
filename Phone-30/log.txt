@@ -1,0 +1,213 @@
+12-23 11:07:29.393   495   552 V BackupManagerService: [UserID:0] restoreAtInstall pkg=io.nouswake.munajat token=1 restoreSet=0
+12-23 11:07:30.308  2000  2000 I MediaProvider: Invalidating LocalCallingIdentity cache for package io.nouswake.munajat. Reason: package android.intent.action.PACKAGE_ADDED
+12-23 11:07:30.309   690   690 D AvrcpMediaPlayerList: Name of package changed: io.nouswake.munajat
+12-23 11:07:30.995  1678  1678 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.nouswake.munajat flg=0x4000010 (has extras) }
+12-23 11:07:32.765   495   552 I AppsFilter: interaction: PackageSetting{ce6dc4d io.nouswake.munajat/10167} -> PackageSetting{5f97302 com.google.android.youtube/10147} BLOCKED
+12-23 11:07:32.765   495   552 I AppsFilter: interaction: PackageSetting{ce6dc4d io.nouswake.munajat/10167} -> PackageSetting{1ccc413 com.google.android.googlequicksearchbox/10123} BLOCKED
+12-23 11:07:32.766   495   552 I AppsFilter: interaction: PackageSetting{ce6dc4d io.nouswake.munajat/10167} -> PackageSetting{19f7650 com.google.android.apps.messaging/10145} BLOCKED
+12-23 11:07:32.766   495   552 I AppsFilter: interaction: PackageSetting{ce6dc4d io.nouswake.munajat/10167} -> PackageSetting{8d1f049 com.google.android.gm/10132} BLOCKED
+12-23 11:07:32.766   495   552 I AppsFilter: interaction: PackageSetting{ce6dc4d io.nouswake.munajat/10167} -> PackageSetting{a0fbd4e com.google.android.apps.wellbeing/10113} BLOCKED
+12-23 11:07:32.766   495   552 I AppsFilter: interaction: PackageSetting{ce6dc4d io.nouswake.munajat/10167} -> PackageSetting{cb58e6f com.google.android.partnersetup/10115} BLOCKED
+12-23 11:07:32.766   495   552 I AppsFilter: interaction: PackageSetting{ce6dc4d io.nouswake.munajat/10167} -> PackageSetting{38da77c com.google.android.cellbroadcastreceiver/10162} BLOCKED
+12-23 11:07:32.766   495   552 I AppsFilter: interaction: PackageSetting{ce6dc4d io.nouswake.munajat/10167} -> PackageSetting{2404805 com.google.android.inputmethod.latin/10133} BLOCKED
+12-23 11:07:37.232   495   535 I ActivityManager: Start proc 2836:com.google.android.webview:webview_service/u0a144 for service {com.google.android.webview/org.chromium.android_webview.services.VariationsSeedServer}
+12-23 11:07:38.835  1350  2420 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.nouswake.munajat flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-23 11:07:38.837  1350  2892 I FontsPackageChangeOp: Package io.nouswake.munajat has no metadata
+12-23 11:07:38.909  1350  2420 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://_ZOtgu7MAn68_BaZz6yzWMJ27nDBdsZGJAI7mrLoWV1nTRy8zEA6mfgxhzqIpLXfc8WnhAmvMEav79Jltu5AJQ==@io.nouswake.munajat/ was not found. Marking affiliation data as stale...
+12-23 11:07:38.969   495  1755 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.nouswake.munajat flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+12-23 11:07:38.970   495   534 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.nouswake.munajat flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-23 11:07:38.970   495   534 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.nouswake.munajat flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-23 11:07:38.970   495   534 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.nouswake.munajat flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-23 11:07:38.970   495   534 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.nouswake.munajat flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-23 11:07:38.970   495   534 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.nouswake.munajat flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-23 11:07:39.111  1135  2237 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.nouswake.munajat flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-23 11:07:39.112  1135  2333 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.nouswake.munajat flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-23 11:07:42.845   495   552 I AppsFilter: interaction: PackageSetting{ce6dc4d io.nouswake.munajat/10167} -> PackageSetting{5f97302 com.google.android.youtube/10147} BLOCKED
+12-23 11:07:42.845   495   552 I AppsFilter: interaction: PackageSetting{ce6dc4d io.nouswake.munajat/10167} -> PackageSetting{1ccc413 com.google.android.googlequicksearchbox/10123} BLOCKED
+12-23 11:07:42.845   495   552 I AppsFilter: interaction: PackageSetting{ce6dc4d io.nouswake.munajat/10167} -> PackageSetting{19f7650 com.google.android.apps.messaging/10145} BLOCKED
+12-23 11:07:42.845   495   552 I AppsFilter: interaction: PackageSetting{ce6dc4d io.nouswake.munajat/10167} -> PackageSetting{8d1f049 com.google.android.gm/10132} BLOCKED
+12-23 11:07:42.845   495   552 I AppsFilter: interaction: PackageSetting{ce6dc4d io.nouswake.munajat/10167} -> PackageSetting{36730d3 com.google.android.apps.docs/10138} BLOCKED
+12-23 11:07:45.888  2813  2936 W .apps.messagin: Verification of org.chromium.net.ExperimentalBidirectionalStream$Builder org.chromium.net.impl.CronetUrlRequestContext.newBidirectionalStreamBuilder(java.lang.String, org.chromium.net.BidirectionalStream$Callback, java.util.concurrent.Executor) took 139.770ms (42.93 bytecodes/s) (976B approximate peak alloc)
+12-23 11:07:51.163   495  1806 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=io.nouswake.munajat/.MainActivity} from uid 2000
+12-23 11:07:51.247   495   535 I ActivityManager: Start proc 3886:io.nouswake.munajat/u0a167 for pre-top-activity {io.nouswake.munajat/io.nouswake.munajat.MainActivity}
+12-23 11:07:52.350   495   535 I ActivityManager: Start proc 3926:com.google.android.webview:webview_service/u0a144 for service {com.google.android.webview/org.chromium.android_webview.services.VariationsSeedServer}
+12-23 11:07:52.386   495   535 I ActivityManager: Start proc 3934:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {io.nouswake.munajat/org.chromium.content.app.SandboxedProcessService0:0}
+12-23 11:07:52.400  3886  3886 E chromium: [ERROR:filesystem_posix.cc(62)] mkdir /data/user/0/io.nouswake.munajat/cache/WebView/Crashpad: No such file or directory (2)
+12-23 11:07:52.483  3886  3886 I TetheringManager: registerTetheringEventCallback:io.nouswake.munajat
+12-23 11:07:52.516  3886  3948 W chromium: [WARNING:dns_config_service_posix.cc(341)] Failed to read DnsConfig.
+12-23 11:07:52.898   495   552 I AppsFilter: interaction: PackageSetting{ce6dc4d io.nouswake.munajat/10167} -> PackageSetting{1ccc413 com.google.android.googlequicksearchbox/10123} BLOCKED
+12-23 11:07:52.898   495   552 I AppsFilter: interaction: PackageSetting{ce6dc4d io.nouswake.munajat/10167} -> PackageSetting{19f7650 com.google.android.apps.messaging/10145} BLOCKED
+12-23 11:07:52.898   495   552 I AppsFilter: interaction: PackageSetting{ce6dc4d io.nouswake.munajat/10167} -> PackageSetting{273c680 com.android.camera2/10134} BLOCKED
+12-23 11:07:52.898   495   552 I AppsFilter: interaction: PackageSetting{ce6dc4d io.nouswake.munajat/10167} -> PackageSetting{6bdbf28 com.google.android.apps.maps/10137} BLOCKED
+12-23 11:07:52.898   495   552 I AppsFilter: interaction: PackageSetting{ce6dc4d io.nouswake.munajat/10167} -> PackageSetting{e95fb58 com.google.android.calendar/10146} BLOCKED
+12-23 11:07:55.296   495  4083 E ActivityManager:  +0% 3886/io.nouswake.munajat: 0% user + 0% kernel
+12-23 11:07:55.296   495  4083 E ActivityManager:  +0% 3934/com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0: 0% user + 0% kernel
+12-23 11:07:57.461   495   533 D ArtManagerInternalImpl: /data/misc/iorapd/io.nouswake.munajat/4/io.nouswake.munajat.MainActivity/compiled_traces/compiled_trace.pb doesn't exist
+12-23 11:07:57.463   495   533 I ActivityTaskManager: Displayed io.nouswake.munajat/.MainActivity: +2s177ms
+12-23 11:08:00.438   495  2434 I AppsFilter: interaction: PackageSetting{ce6dc4d io.nouswake.munajat/10167} -> PackageSetting{8d1f049 com.google.android.gm/10132} BLOCKED
+12-23 11:08:01.343   495   535 I ActivityManager: Start proc 4586:com.android.chrome/u0a131 for service {com.android.chrome/org.chromium.chrome.browser.customtabs.CustomTabsConnectionService}
+12-23 11:08:01.931  4607  4607 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 11:08:01.940  4607  4607 I AndroidRuntime: Using default boot image
+12-23 11:08:01.940  4607  4607 I AndroidRuntime: Leaving lock profiling enabled
+12-23 11:08:02.099  4586  4606 W .android.chrom: Long monitor contention with owner CrAsyncTask #2 (4635) at boolean hj.g(java.lang.String)(chromium-TrichromeChromeGoogle.aab-stable-410410686:13) waiters=0 in boolean hj.g(java.lang.String) for 436ms
+12-23 11:08:02.264   425  3881 I iorapd  : Perfetto TraceBuffer saved to file: /data/misc/iorapd/io.nouswake.munajat/4/io.nouswake.munajat.MainActivity/raw_traces/1798024081157226590.perfetto_trace.pb
+12-23 11:08:02.497  4607  4607 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 11:08:03.017  1135  2244 I anhw    : Scheduling Phenotype for a PhenotypeSyncImmediately(6, org.chromium.net.cronet) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-23 11:08:03.781  4607  4607 D AndroidRuntime: Shutting down VM
+12-23 11:08:06.463   495   552 I AppsFilter: interaction: PackageSetting{ce6dc4d io.nouswake.munajat/10167} -> PackageSetting{5f97302 com.google.android.youtube/10147} BLOCKED
+12-23 11:08:06.463   495   552 I AppsFilter: interaction: PackageSetting{ce6dc4d io.nouswake.munajat/10167} -> PackageSetting{8d1f049 com.google.android.gm/10132} BLOCKED
+12-23 11:08:06.463   495   552 I AppsFilter: interaction: PackageSetting{ce6dc4d io.nouswake.munajat/10167} -> PackageSetting{a276def com.google.android.setupwizard/10114} BLOCKED
+12-23 11:08:06.463   495   552 I AppsFilter: interaction: PackageSetting{ce6dc4d io.nouswake.munajat/10167} -> PackageSetting{a0fbd4e com.google.android.apps.wellbeing/10113} BLOCKED
+12-23 11:08:06.464   495   552 I AppsFilter: interaction: PackageSetting{ce6dc4d io.nouswake.munajat/10167} -> PackageSetting{6bdbf28 com.google.android.apps.maps/10137} BLOCKED
+12-23 11:08:06.464   495   552 I AppsFilter: interaction: PackageSetting{ce6dc4d io.nouswake.munajat/10167} -> PackageSetting{c22d0fc com.google.android.videos/10143} BLOCKED
+12-23 11:08:06.464   495   552 I AppsFilter: interaction: PackageSetting{ce6dc4d io.nouswake.munajat/10167} -> PackageSetting{567f385 com.google.android.apps.photos/10139} BLOCKED
+12-23 11:08:06.464   495   552 I AppsFilter: interaction: PackageSetting{ce6dc4d io.nouswake.munajat/10167} -> PackageSetting{77bc292 com.google.android.projection.gearhead/10116} BLOCKED
+12-23 11:08:06.464   495   552 I AppsFilter: interaction: PackageSetting{ce6dc4d io.nouswake.munajat/10167} -> PackageSetting{75365da com.google.android.apps.youtube.music/10136} BLOCKED
+12-23 11:08:07.750  5268  5268 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 11:08:07.766  5268  5268 I AndroidRuntime: Using default boot image
+12-23 11:08:07.766  5268  5268 I AndroidRuntime: Leaving lock profiling enabled
+12-23 11:08:07.966  5268  5268 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 11:08:09.017  5268  5268 D AndroidRuntime: Shutting down VM
+12-23 11:08:09.779  5446  5446 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 11:08:09.781  5446  5446 I AndroidRuntime: Using default boot image
+12-23 11:08:09.781  5446  5446 I AndroidRuntime: Leaving lock profiling enabled
+12-23 11:08:09.907  5446  5446 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-23 11:08:09.967  5446  5446 D AndroidRuntime: Shutting down VM
+12-23 11:08:12.401  5488  5488 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 11:08:12.403  5488  5488 I AndroidRuntime: Using default boot image
+12-23 11:08:12.403  5488  5488 I AndroidRuntime: Leaving lock profiling enabled
+12-23 11:08:12.684  5488  5488 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 11:08:13.266   495  5482 I PackageDexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/~~_BSFlBzQmrAYfqI09memvA==/io.nouswake.munajat-2ARNeWUUIpSIUnDIfmc9WA==/base.apk pkg=io.nouswake.munajat isa=x86_64 dexoptFlags=boot_complete,debuggable,public,enable_hidden_api_checks targetFilter=verify oatDir=/data/app/~~_BSFlBzQmrAYfqI09memvA==/io.nouswake.munajat-2ARNeWUUIpSIUnDIfmc9WA==/oat classLoaderContext=PCL[]{}
+12-23 11:08:13.273   424  1657 V installd: DexInv: --- BEGIN '/data/app/~~_BSFlBzQmrAYfqI09memvA==/io.nouswake.munajat-2ARNeWUUIpSIUnDIfmc9WA==/base.apk' ---
+12-23 11:08:13.390  5619  5619 I dex2oat32: /apex/com.android.art/bin/dex2oat32 --input-vdex-fd=-1 --output-vdex-fd=9 --updatable-bcp-packages-file=/system/etc/updatable-bcp-packages.txt --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=verify --debuggable --classpath-dir=/data/app/~~_BSFlBzQmrAYfqI09memvA==/io.nouswake.munajat-2ARNeWUUIpSIUnDIfmc9WA== --class-loader-context=PCL[]{} --generate-mini-debug-info --compact-dex-level=none --compilation-reason=boot
+12-23 11:08:13.839   424  1657 V installd: DexInv: --- END '/data/app/~~_BSFlBzQmrAYfqI09memvA==/io.nouswake.munajat-2ARNeWUUIpSIUnDIfmc9WA==/base.apk' (success) ---
+12-23 11:08:13.844  5488  5488 D AndroidRuntime: Shutting down VM
+12-23 11:08:14.479   495  5482 I BackgroundDexOptService: Pinning optimized code {android, io.nouswake.munajat}
+12-23 11:08:14.499   495  5482 D IorapForwardingService: onPackagesUpdated: io.nouswake.munajat
+12-23 11:08:17.194  5758  5758 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 11:08:17.198  5758  5758 I AndroidRuntime: Using default boot image
+12-23 11:08:17.198  5758  5758 I AndroidRuntime: Leaving lock profiling enabled
+12-23 11:08:17.371  5758  5758 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 11:08:18.551  5758  5758 D AndroidRuntime: Shutting down VM
+12-23 11:08:19.259  5871  5871 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 11:08:19.262  5871  5871 I AndroidRuntime: Using default boot image
+12-23 11:08:19.262  5871  5871 I AndroidRuntime: Leaving lock profiling enabled
+12-23 11:08:19.425  5871  5871 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-23 11:08:19.446  5871  5871 D AndroidRuntime: Shutting down VM
+12-23 11:08:23.912  5948  5948 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 11:08:23.914  5948  5948 I AndroidRuntime: Using default boot image
+12-23 11:08:23.914  5948  5948 I AndroidRuntime: Leaving lock profiling enabled
+12-23 11:08:24.072  5948  5948 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 11:08:25.207  5948  5948 D AndroidRuntime: Shutting down VM
+12-23 11:08:25.767  5978  5978 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 11:08:25.788  5978  5978 I AndroidRuntime: Using default boot image
+12-23 11:08:25.788  5978  5978 I AndroidRuntime: Leaving lock profiling enabled
+12-23 11:08:25.865  5978  5978 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-23 11:08:25.879  5978  5978 D AndroidRuntime: Shutting down VM
+12-23 11:08:30.190  5999  5999 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 11:08:30.192  5999  5999 I AndroidRuntime: Using default boot image
+12-23 11:08:30.192  5999  5999 I AndroidRuntime: Leaving lock profiling enabled
+12-23 11:08:30.271  5999  5999 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 11:08:31.300  5999  5999 D AndroidRuntime: Shutting down VM
+12-23 11:08:31.651   495   552 I AppsFilter: interaction: PackageSetting{ce6dc4d io.nouswake.munajat/10167} -> PackageSetting{8d1f049 com.google.android.gm/10132} BLOCKED
+12-23 11:08:31.835  6033  6033 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 11:08:31.837  6033  6033 I AndroidRuntime: Using default boot image
+12-23 11:08:31.837  6033  6033 I AndroidRuntime: Leaving lock profiling enabled
+12-23 11:08:31.914  6033  6033 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-23 11:08:31.919  6033  6033 D AndroidRuntime: Shutting down VM
+12-23 11:08:36.157  6050  6050 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 11:08:36.159  6050  6050 I AndroidRuntime: Using default boot image
+12-23 11:08:36.159  6050  6050 I AndroidRuntime: Leaving lock profiling enabled
+12-23 11:08:36.230  6050  6050 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 11:08:37.288  6050  6050 D AndroidRuntime: Shutting down VM
+12-23 11:08:37.777  6070  6070 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 11:08:37.779  6070  6070 I AndroidRuntime: Using default boot image
+12-23 11:08:37.779  6070  6070 I AndroidRuntime: Leaving lock profiling enabled
+12-23 11:08:37.847  6070  6070 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-23 11:08:37.853  6070  6070 D AndroidRuntime: Shutting down VM
+12-23 11:08:39.841  6083  6083 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 11:08:39.843  6083  6083 I AndroidRuntime: Using default boot image
+12-23 11:08:39.843  6083  6083 I AndroidRuntime: Leaving lock profiling enabled
+12-23 11:08:39.911  6083  6083 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-23 11:08:40.190  6083  6083 D AndroidRuntime: Shutting down VM
+12-23 11:08:42.954  6152  6152 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 11:08:42.956  6152  6152 I AndroidRuntime: Using default boot image
+12-23 11:08:42.956  6152  6152 I AndroidRuntime: Leaving lock profiling enabled
+12-23 11:08:43.023  6152  6152 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-23 11:08:43.037  6152  6152 D AndroidRuntime: Shutting down VM
+12-23 11:08:44.549  6167  6167 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 11:08:44.551  6167  6167 I AndroidRuntime: Using default boot image
+12-23 11:08:44.551  6167  6167 I AndroidRuntime: Leaving lock profiling enabled
+12-23 11:08:44.623  6167  6167 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-23 11:08:44.627  6167  6167 D AndroidRuntime: Shutting down VM
+12-23 11:08:48.430  6186  6186 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 11:08:48.432  6186  6186 I AndroidRuntime: Using default boot image
+12-23 11:08:48.432  6186  6186 I AndroidRuntime: Leaving lock profiling enabled
+12-23 11:08:48.506  6186  6186 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 11:08:49.582  6186  6186 D AndroidRuntime: Shutting down VM
+12-23 11:08:50.073  6205  6205 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 11:08:50.075  6205  6205 I AndroidRuntime: Using default boot image
+12-23 11:08:50.075  6205  6205 I AndroidRuntime: Leaving lock profiling enabled
+12-23 11:08:50.146  6205  6205 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-23 11:08:50.151  6205  6205 D AndroidRuntime: Shutting down VM
+12-23 11:08:55.196   495   983 I ActivityManager: Force stopping io.nouswake.munajat appid=10167 user=0: from pid 6227
+12-23 11:08:55.196   495   983 I ActivityManager: Killing 3886:io.nouswake.munajat/u0a167 (adj 0): stop io.nouswake.munajat due to from pid 6227
+12-23 11:08:55.204   495   983 I ActivityManager: Killing 3934:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a167i0 (adj 0): isolated not needed
+12-23 11:08:55.206   495   983 W ActivityTaskManager: Force removing ActivityRecord{ccfbc75 u0 io.nouswake.munajat/.MainActivity t9 f}}: app died, no saved state
+12-23 11:08:55.211   495   586 W InputDispatcher: channel 'ce704b4 io.nouswake.munajat/io.nouswake.munajat.MainActivity (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+12-23 11:08:55.211   495   586 E InputDispatcher: channel 'ce704b4 io.nouswake.munajat/io.nouswake.munajat.MainActivity (server)' ~ Channel is unrecoverably broken and will be disposed!
+12-23 11:08:55.235   495   983 W InputDispatcher: Attempted to unregister already unregistered input channel 'ce704b4 io.nouswake.munajat/io.nouswake.munajat.MainActivity (server)'
+12-23 11:08:55.312   495   803 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=io.nouswake.munajat/.MainActivity} from uid 2000
+12-23 11:08:55.376   495   535 I ActivityManager: Start proc 6236:io.nouswake.munajat/u0a167 for pre-top-activity {io.nouswake.munajat/io.nouswake.munajat.MainActivity}
+12-23 11:08:56.262   495   535 I ActivityManager: Start proc 6271:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i1 for  {io.nouswake.munajat/org.chromium.content.app.SandboxedProcessService0:0}
+12-23 11:08:56.321  6236  6236 I TetheringManager: registerTetheringEventCallback:io.nouswake.munajat
+12-23 11:08:56.367  6236  6282 W chromium: [WARNING:dns_config_service_posix.cc(341)] Failed to read DnsConfig.
+12-23 11:08:56.961   495   533 D ArtManagerInternalImpl: /data/misc/iorapd/io.nouswake.munajat/4/io.nouswake.munajat.MainActivity/compiled_traces/compiled_trace.pb doesn't exist
+12-23 11:08:57.089   495   533 I ActivityTaskManager: Displayed io.nouswake.munajat/.MainActivity: +1s503ms
+12-23 11:09:00.475   425  6243 I iorapd  : Perfetto TraceBuffer saved to file: /data/misc/iorapd/io.nouswake.munajat/4/io.nouswake.munajat.MainActivity/raw_traces/1798024140473402010.perfetto_trace.pb
+12-23 11:09:01.897  6326  6326 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 11:09:01.899  6326  6326 I AndroidRuntime: Using default boot image
+12-23 11:09:01.899  6326  6326 I AndroidRuntime: Leaving lock profiling enabled
+12-23 11:09:01.969  6326  6326 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 11:09:03.018  6326  6326 D AndroidRuntime: Shutting down VM
+12-23 11:09:04.091   495   552 I AppsFilter: interaction: PackageSetting{ce6dc4d io.nouswake.munajat/10167} -> PackageSetting{1ccc413 com.google.android.googlequicksearchbox/10123} BLOCKED
+12-23 11:09:05.593  6420  6420 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 11:09:05.613  6420  6420 I AndroidRuntime: Using default boot image
+12-23 11:09:05.613  6420  6420 I AndroidRuntime: Leaving lock profiling enabled
+12-23 11:09:05.736  6420  6420 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 11:09:06.779  6420  6420 D AndroidRuntime: Shutting down VM
+12-23 11:09:07.291  6438  6438 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 11:09:07.293  6438  6438 I AndroidRuntime: Using default boot image
+12-23 11:09:07.293  6438  6438 I AndroidRuntime: Leaving lock profiling enabled
+12-23 11:09:07.363  6438  6438 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-23 11:09:07.370  6438  6438 D AndroidRuntime: Shutting down VM
+12-23 11:09:11.607  6455  6455 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 11:09:11.609  6455  6455 I AndroidRuntime: Using default boot image
+12-23 11:09:11.609  6455  6455 I AndroidRuntime: Leaving lock profiling enabled
+12-23 11:09:11.689  6455  6455 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 11:09:12.714  6455  6455 D AndroidRuntime: Shutting down VM
+12-23 11:09:13.196  6500  6500 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 11:09:13.198  6500  6500 I AndroidRuntime: Using default boot image
+12-23 11:09:13.198  6500  6500 I AndroidRuntime: Leaving lock profiling enabled
+12-23 11:09:13.265  6500  6500 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 11:09:14.293  6500  6500 D AndroidRuntime: Shutting down VM
+12-23 11:09:14.777  6518  6518 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 11:09:14.779  6518  6518 I AndroidRuntime: Using default boot image
+12-23 11:09:14.779  6518  6518 I AndroidRuntime: Leaving lock profiling enabled
+12-23 11:09:14.851  6518  6518 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-23 11:09:14.856  6518  6518 D AndroidRuntime: Shutting down VM
+12-23 11:09:16.887  6531  6531 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 11:09:16.890  6531  6531 I AndroidRuntime: Using default boot image
+12-23 11:09:16.891  6531  6531 I AndroidRuntime: Leaving lock profiling enabled
+12-23 11:09:16.991  6531  6531 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 11:09:18.023  6531  6531 D AndroidRuntime: Shutting down VM
+12-23 11:09:18.510  6550  6550 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 11:09:18.512  6550  6550 I AndroidRuntime: Using default boot image
+12-23 11:09:18.512  6550  6550 I AndroidRuntime: Leaving lock profiling enabled
+12-23 11:09:18.578  6550  6550 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-23 11:09:18.583  6550  6550 D AndroidRuntime: Shutting down VM
+12-23 11:09:22.880  6592  6592 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 11:09:22.882  6592  6592 I AndroidRuntime: Using default boot image
+12-23 11:09:22.882  6592  6592 I AndroidRuntime: Leaving lock profiling enabled
+12-23 11:09:22.964  6592  6592 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 11:09:24.004  6592  6592 D AndroidRuntime: Shutting down VM

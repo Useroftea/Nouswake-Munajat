@@ -1,0 +1,630 @@
+12-23 11:07:14.734  1330  1847 W chromium: [1223/110714.734758:WARNING:dns_config_service_android.cc(81)] Failed to read DnsConfig.
+12-23 11:07:16.661   555   876 I SdkSandboxManager: No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10209, mPackageName='io.nouswake.munajat, mAppProcessToken='null'}
+12-23 11:07:16.874   555   865 D ShortcutService: adding package: io.nouswake.munajat userId0
+12-23 11:07:16.874   555   865 D ShortcutService: handlePackageAdded: io.nouswake.munajat user=0
+12-23 11:07:16.874   555   865 D ShortcutService: rescanPackageIfNeeded 0@io.nouswake.munajat, forceRescan=true , isNewApp=true
+12-23 11:07:16.874   555   865 D ShortcutService: Package io.nouswake.munajat has 0 manifest shortcut(s), and 0 share target(s)
+12-23 11:07:17.939  1073  1073 D CarrierSvcBindHelper: onPackageAdded: io.nouswake.munajat
+12-23 11:07:17.949  1073  1267 D ImsResolver: maybeAddedImsService, packageName: io.nouswake.munajat
+12-23 11:07:18.414   555   555 I AppsFilter: interaction: PackageSetting{bac28d8 com.android.microdroid.empty_payload/10203} -> PackageSetting{bcf6431 io.nouswake.munajat/10209} BLOCKED
+12-23 11:07:18.434   911   911 I SafetyLabelChangedBroadcastReceiver: received broadcast packageName: io.nouswake.munajat, current user: UserHandle{0}, packageChangeEvent: NEW_INSTALL, intent user: UserHandle{0}
+12-23 11:07:18.516  1073  1073 D CarrierSvcBindHelper: onPackageModified: io.nouswake.munajat
+12-23 11:07:18.644  1073  1267 D ImsResolver: maybeAddedImsService, packageName: io.nouswake.munajat
+12-23 11:07:19.101   555   865 D ShortcutService: changing package: io.nouswake.munajat userId0
+12-23 11:07:19.101   555   865 D ShortcutService: handlePackageChanged: io.nouswake.munajat user=0
+12-23 11:07:19.101   555   865 D ShortcutService: rescanPackageIfNeeded 0@io.nouswake.munajat, forceRescan=true , isNewApp=true
+12-23 11:07:19.101   555   865 D ShortcutService: Package io.nouswake.munajat has 0 manifest shortcut(s), and 0 share target(s)
+12-23 11:07:19.516  1158  1197 I Launcher.IconCache: Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{io.nouswake.munajat/io.nouswake.munajat.MainActivity}
+12-23 11:07:20.098  1398  1398 I AiAiEcho: AppFetcherImpl onPackageChanged io.nouswake.munajat.
+12-23 11:07:20.100  1398  2125 I AiAiEcho: AppIndexer Package:[io.nouswake.munajat] UserProfile:[0] Enabled:[true].
+12-23 11:07:20.100  1398  2125 I AiAiEcho: AppFetcherImplV2 updateApps package:[io.nouswake.munajat], userId:[0], reason:[package is updated.].
+12-23 11:07:20.377  1158  1164 W s.nexuslauncher: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~1Feklp0EU5ZpQv5PTNmwOw==/io.nouswake.munajat-dhrQ2fsha9FyMsmP73zbyw==/base.apk' with 1 weak references
+12-23 11:07:21.087  1199  2380 W chromium: [1223/110721.038362:WARNING:dns_config_service_android.cc(81)] Failed to read DnsConfig.
+12-23 11:07:22.418  1398  1409 W ogle.android.as: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~1Feklp0EU5ZpQv5PTNmwOw==/io.nouswake.munajat-dhrQ2fsha9FyMsmP73zbyw==/base.apk' with 1 weak references
+12-23 11:07:22.537  1199  1434 W FontLog : 	at org.chromium.net.impl.CronetUrlRequest.onError(:com.google.android.gms.dynamite_cronetdynamite@242335041@24.23.35 (190800-0):6)
+12-23 11:07:22.735  1158  1197 D PackageUpdatedTask: Package updated: mOp=UPDATE packages=[io.nouswake.munajat]
+12-23 11:07:22.823   555   613 I AppsFilter: interaction: PackageSetting{bcf6431 io.nouswake.munajat/10209} -> PackageSetting{69a072 com.google.android.googlequicksearchbox/10144} BLOCKED
+12-23 11:07:22.823   555   613 I AppsFilter: interaction: PackageSetting{bcf6431 io.nouswake.munajat/10209} -> PackageSetting{6083cc3 com.google.android.as/10136} BLOCKED
+12-23 11:07:22.823   555   613 I AppsFilter: interaction: PackageSetting{bcf6431 io.nouswake.munajat/10209} -> PackageSetting{5d77940 com.google.android.cellbroadcastreceiver/10186} BLOCKED
+12-23 11:07:22.823   555   613 I AppsFilter: interaction: PackageSetting{bcf6431 io.nouswake.munajat/10209} -> PackageSetting{b305079 com.google.android.inputmethod.latin/10152} BLOCKED
+12-23 11:07:24.713  1158  1164 W s.nexuslauncher: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~1Feklp0EU5ZpQv5PTNmwOw==/io.nouswake.munajat-dhrQ2fsha9FyMsmP73zbyw==/base.apk' with 1 weak references
+12-23 11:07:25.253  1651  2565 W chromium: [1223/110725.252911:WARNING:url_request_context_config.cc(716)] Unrecognized Cronet experimental option "enable_telemetry" with params "false
+12-23 11:07:25.253  1651  2565 W chromium: 
+12-23 11:07:27.866  1312  1324 W gle.android.gms: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~1Feklp0EU5ZpQv5PTNmwOw==/io.nouswake.munajat-dhrQ2fsha9FyMsmP73zbyw==/base.apk' with 1 weak references
+12-23 11:07:28.004  2652  2686 D nativeloader: Load /data/app/~~aay2Y-gx35GMjpWihOkLcw==/com.android.chrome-7tUrqG1gvxO8zWxYUs2FVQ==/Chrome.apk!/lib/x86_64/libchromium_android_linker.so using ns clns-8 from class loader (caller=/data/app/~~aay2Y-gx35GMjpWihOkLcw==/com.android.chrome-7tUrqG1gvxO8zWxYUs2FVQ==/Chrome.apk): ok
+12-23 11:07:29.920   555   997 I AppsFilter: interaction: PackageSetting{bcf6431 io.nouswake.munajat/10209} -> PackageSetting{7a6d3a6 com.google.android.documentsui/10095} BLOCKED
+12-23 11:07:31.286  1312  2814 I Blockstore: [DataStoreImpl] Clearing Blockstore Data for package io.nouswake.munajat [CONTEXT service_id=258 ]
+12-23 11:07:31.375  1199  2297 I FontLog : Package io.nouswake.munajat has no metadata [CONTEXT service_id=132 ]
+12-23 11:07:32.333  1312  1324 W gle.android.gms: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~1Feklp0EU5ZpQv5PTNmwOw==/io.nouswake.munajat-dhrQ2fsha9FyMsmP73zbyw==/base.apk' with 1 weak references
+12-23 11:07:32.861   555   613 I AppsFilter: interaction: PackageSetting{bcf6431 io.nouswake.munajat/10209} -> PackageSetting{1414354 com.google.android.googlequicksearchbox/10144} BLOCKED
+12-23 11:07:32.862   555   613 I AppsFilter: interaction: PackageSetting{bcf6431 io.nouswake.munajat/10209} -> PackageSetting{24572fd com.android.camera2/10157} BLOCKED
+12-23 11:07:32.863   555   613 I AppsFilter: interaction: PackageSetting{bcf6431 io.nouswake.munajat/10209} -> PackageSetting{d493bf2 com.google.android.devicelockcontroller/10206} BLOCKED
+12-23 11:07:32.864   555   613 I AppsFilter: interaction: PackageSetting{bcf6431 io.nouswake.munajat/10209} -> PackageSetting{79e7243 com.google.android.rkpdapp/10205} BLOCKED
+12-23 11:07:32.870   555   613 I AppsFilter: interaction: PackageSetting{bcf6431 io.nouswake.munajat/10209} -> PackageSetting{5354977 com.google.android.partnersetup/10133} BLOCKED
+12-23 11:07:32.876   555   613 I AppsFilter: interaction: PackageSetting{bcf6431 io.nouswake.munajat/10209} -> PackageSetting{36ce4d com.google.android.settings.intelligence/10140} BLOCKED
+12-23 11:07:32.889   555  1448 I AppsFilter: interaction: PackageSetting{bcf6431 io.nouswake.munajat/10209} -> PackageSetting{5a4e4bd com.google.android.devicelockcontroller/10206} BLOCKED
+12-23 11:07:34.622   555  1615 I AppsFilter: interaction: PackageSetting{bcf6431 io.nouswake.munajat/10209} -> PackageSetting{fb1deb com.google.android.settings.intelligence/10140} BLOCKED
+12-23 11:07:34.637   555  1615 I AppsFilter: interaction: PackageSetting{bcf6431 io.nouswake.munajat/10209} -> PackageSetting{f90b9e1 com.google.android.settings.intelligence/10140} BLOCKED
+12-23 11:07:35.161   555  1632 V SplashScreenExceptionList: SplashScreen checking exception for package io.nouswake.munajat (target sdk:35) -> false
+12-23 11:07:35.200   555  1632 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=io.nouswake.munajat/.MainActivity} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-23 11:07:35.216   555   809 I AppsFilter: interaction: PackageSetting{bac28d8 com.android.microdroid.empty_payload/10203} -> PackageSetting{92057cd io.nouswake.munajat/10209} BLOCKED
+12-23 11:07:35.220  1158  1158 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=8, baseIntent=Intent { flg=0x10000000 cmp=io.nouswake.munajat/.MainActivity }
+12-23 11:07:35.272   555   848 I AppWidgetServiceImpl: Updating package stopped masked state for uid 10209 package io.nouswake.munajat isStopped false
+12-23 11:07:35.379   555   590 I ActivityManager: Start proc 3091:io.nouswake.munajat/u0a209 for next-top-activity {io.nouswake.munajat/io.nouswake.munajat.MainActivity}
+12-23 11:07:35.512  3091  3091 I ouswake.munajat: Late-enabling -Xcheck:jni
+12-23 11:07:35.568  3091  3091 I ouswake.munajat: Using CollectorTypeCMC GC.
+12-23 11:07:35.569  3091  3091 W ouswake.munajat: Unexpected CPU variant for x86: x86_64.
+12-23 11:07:35.569  3091  3091 W ouswake.munajat: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, default
+12-23 11:07:35.687   555   997 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{5f258fe com.google.android.healthconnect.controller/10191} BLOCKED
+12-23 11:07:35.716  3091  3091 W ziparchive: Unable to open '/data/app/~~1Feklp0EU5ZpQv5PTNmwOw==/io.nouswake.munajat-dhrQ2fsha9FyMsmP73zbyw==/base.dm': No such file or directory
+12-23 11:07:35.716  3091  3091 W ziparchive: Unable to open '/data/app/~~1Feklp0EU5ZpQv5PTNmwOw==/io.nouswake.munajat-dhrQ2fsha9FyMsmP73zbyw==/base.dm': No such file or directory
+12-23 11:07:35.717  3091  3091 D nativeloader: Configuring clns-7 for other apk /data/app/~~1Feklp0EU5ZpQv5PTNmwOw==/io.nouswake.munajat-dhrQ2fsha9FyMsmP73zbyw==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~1Feklp0EU5ZpQv5PTNmwOw==/io.nouswake.munajat-dhrQ2fsha9FyMsmP73zbyw==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/io.nouswake.munajat
+12-23 11:07:35.755   555   577 V WindowManager:         {WCT{RemoteToken{b7ecedc Task{a9d949c #8 type=standard A=10209:io.nouswake.munajat}}} m=OPEN f=MOVE_TO_TOP leash=Surface(name=Task=8)/@0x5d979f1 sb=Rect(0, 0 - 1080, 2280) eb=Rect(0, 0 - 1080, 2280) d=0 taskParent=-1},
+12-23 11:07:36.048  3091  3091 W ouswake.munajat: Entry not found
+12-23 11:07:36.098   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{9aa9ac9 com.android.cts.priv.ctsshim/10207} BLOCKED
+12-23 11:07:36.098   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{94355ce com.google.android.youtube/10167} BLOCKED
+12-23 11:07:36.098   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{1247cef com.android.internal.display.cutout.emulation.corner/10002} BLOCKED
+12-23 11:07:36.098   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{a7433fc com.android.internal.display.cutout.emulation.double/10083} BLOCKED
+12-23 11:07:36.098   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{1414354 com.google.android.googlequicksearchbox/10144} BLOCKED
+12-23 11:07:36.098   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{c391a85 com.google.android.onetimeinitializer/10128} BLOCKED
+12-23 11:07:36.098   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{24300da com.google.android.ext.shared/10117} BLOCKED
+12-23 11:07:36.098   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{365f90b com.android.virtualmachine.res/10202} BLOCKED
+12-23 11:07:36.098   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{dce93e8 com.android.managedprovisioning.auto_generated_rro_product__/10021} BLOCKED
+12-23 11:07:36.098   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{f75da01 com.android.carrierconfig.auto_generated_rro_vendor__/10088} BLOCKED
+12-23 11:07:36.098   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{b6050a6 com.google.android.server.deviceconfig.resources/10189} BLOCKED
+12-23 11:07:36.098   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{6f91ae7 com.android.systemui.emulation.pixel_3_xl/10043} BLOCKED
+12-23 11:07:36.098   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{3ed0694 com.android.systemui.emulation.pixel_4_xl/10068} BLOCKED
+12-23 11:07:36.098   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{e65153d com.android.systemui.emulation.pixel_fold/10019} BLOCKED
+12-23 11:07:36.098   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{7b0d132 com.android.providers.telephony.auto_generated_characteristics_rro/10017} BLOCKED
+12-23 11:07:36.098   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{4b27e83 com.android.simappdialog.auto_generated_rro_product__/10009} BLOCKED
+12-23 11:07:36.098   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{eddf800 com.android.htmlviewer/10115} BLOCKED
+12-23 11:07:36.098   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{612c839 com.google.android.health.connect.backuprestore/10192} BLOCKED
+12-23 11:07:36.099   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{416ce7e com.android.systemui.auto_generated_rro_product__/10047} BLOCKED
+12-23 11:07:36.099   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{4147fdf com.google.android.apps.messaging/10137} BLOCKED
+12-23 11:07:36.099   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{12a942c com.google.android.soundpicker/10162} BLOCKED
+12-23 11:07:36.099   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{e4eaef5 com.google.android.marvin.talkbackoverlay/10085} BLOCKED
+12-23 11:07:36.099   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{74d548a com.google.android.configupdater/10135} BLOCKED
+12-23 11:07:36.099   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{86b3afb com.android.internal.emulation.pixel_3a_xl/10020} BLOCKED
+12-23 11:07:36.099   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{ac2c718 com.android.internal.emulation.pixel_6_pro/10067} BLOCKED
+12-23 11:07:36.099   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{2284571 com.android.internal.emulation.pixel_7_pro/10074} BLOCKED
+12-23 11:07:36.099   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{6b42f56 com.android.internal.emulation.pixel_8_pro/10059} BLOCKED
+12-23 11:07:36.099   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{3a88bd7 com.android.internal.emulation.pixel_9_pro/10036} BLOCKED
+12-23 11:07:36.099   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{8a93cc4 com.android.internal.emulation.pixel_3a/10006} BLOCKED
+12-23 11:07:36.099   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{42ac7ad com.android.internal.emulation.pixel_4a/10039} BLOCKED
+12-23 11:07:36.099   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{bdbeae2 com.android.internal.emulation.pixel_6a/10078} BLOCKED
+12-23 11:07:36.102   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{b000e73 com.android.internal.emulation.pixel_7a/10073} BLOCKED
+12-23 11:07:36.102   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{35f6130 com.android.internal.emulation.pixel_8a/10005} BLOCKED
+12-23 11:07:36.102   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{a5931a9 com.google.android.overlay.googlewebview/10049} BLOCKED
+12-23 11:07:36.102   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{6d1d32e com.google.android.apps.safetyhub/10129} BLOCKED
+12-23 11:07:36.102   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{9431ecf com.google.android.hotspot2.osulogin/10197} BLOCKED
+12-23 11:07:36.102   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{811605c com.android.simappdialog/10121} BLOCKED
+12-23 11:07:36.102   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{dea3f65 com.android.internal.display.cutout.emulation.hole/10052} BLOCKED
+12-23 11:07:36.102   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{92bf43a com.android.internal.display.cutout.emulation.tall/10004} BLOCKED
+12-23 11:07:36.102   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{afcd8eb com.android.internal.systemui.navbar.threebutton/10064} BLOCKED
+12-23 11:07:36.102   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{24572fd com.android.camera2/10157} BLOCKED
+12-23 11:07:36.102   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{8822648 com.android.internal.ranchu.commonoverlay/10051} BLOCKED
+12-23 11:07:36.102   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{ac46ce1 com.android.systemui.auto_generated_rro_vendor__/10089} BLOCKED
+12-23 11:07:36.102   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{5d51a06 com.google.android.deskclock/10148} BLOCKED
+12-23 11:07:36.102   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{4e18c7 com.android.internal.systemui.navbar.twobutton/10001} BLOCKED
+12-23 11:07:36.102   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{6083cc3 com.google.android.as/10136} BLOCKED
+12-23 11:07:36.102   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{db75ef4 com.google.android.gm/10164} BLOCKED
+12-23 11:07:36.102   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{ab9f61d com.android.compos.payload/10204} BLOCKED
+12-23 11:07:36.102   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{198d092 com.android.systemui.emulation.pixel_3/10037} BLOCKED
+12-23 11:07:36.102   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{897a63 com.android.systemui.emulation.pixel_4/10031} BLOCKED
+12-23 11:07:36.102   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{9657660 com.android.systemui.emulation.pixel_5/10071} BLOCKED
+12-23 11:07:36.102   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{884d719 com.android.systemui.emulation.pixel_6/10038} BLOCKED
+12-23 11:07:36.102   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{6f63de com.android.systemui.emulation.pixel_7/10046} BLOCKED
+12-23 11:07:36.103   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{b8f59bf com.android.systemui.emulation.pixel_8/10058} BLOCKED
+12-23 11:07:36.103   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{21b988c com.android.systemui.emulation.pixel_9/10034} BLOCKED
+12-23 11:07:36.103   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{682cbd5 com.android.printspooler/10127} BLOCKED
+12-23 11:07:36.103   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{b89dfea com.google.android.connectivity.resources.goldfish.overlay/10086} BLOCKED
+12-23 11:07:36.103   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{4e9d2db com.android.dreams.basic/10112} BLOCKED
+12-23 11:07:36.103   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{62fb178 com.google.android.networkstack.tethering.emulator/10029} BLOCKED
+12-23 11:07:36.103   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{5315051 com.android.providers.settings.auto_generated_rro_product__/10080} BLOCKED
+12-23 11:07:36.103   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{c1e10b6 com.google.android.as.oss/10131} BLOCKED
+12-23 11:07:36.103   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{4a8c1b7 com.android.traceur.auto_generated_rro_product__/10028} BLOCKED
+12-23 11:07:36.103   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{16a6d24 com.android.internal.emulation.pixel_9_pro_fold/10053} BLOCKED
+12-23 11:07:36.103   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{5a4e4bd com.google.android.devicelockcontroller/10206} BLOCKED
+12-23 11:07:36.103   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{569a08d com.google.android.dialer/10130} BLOCKED
+12-23 11:07:36.103   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{6f28242 com.android.internal.emulation.pixel_3/10018} BLOCKED
+12-23 11:07:36.103   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{9fdc253 com.android.internal.emulation.pixel_4/10055} BLOCKED
+12-23 11:07:36.103   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{1733790 com.android.internal.emulation.pixel_5/10060} BLOCKED
+12-23 11:07:36.108   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{25cb889 com.android.internal.emulation.pixel_6/10023} BLOCKED
+12-23 11:07:36.108   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{4aa808e com.android.internal.emulation.pixel_7/10015} BLOCKED
+12-23 11:07:36.108   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{b9830af com.android.internal.emulation.pixel_8/10030} BLOCKED
+12-23 11:07:36.108   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{4fc3cbc com.android.internal.emulation.pixel_9/10056} BLOCKED
+12-23 11:07:36.108   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{f4f5445 com.google.android.captiveportallogin/10119} BLOCKED
+12-23 11:07:36.108   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{2d2179a android.auto_generated_characteristics_rro/10050} BLOCKED
+12-23 11:07:36.108   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{1c128cb com.google.android.appsearch.apk/10185} BLOCKED
+12-23 11:07:36.108   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{1ae68a8 com.android.musicfx/10093} BLOCKED
+12-23 11:07:36.108   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{515efc1 com.google.android.apps.docs/10158} BLOCKED
+12-23 11:07:36.108   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{e158026 com.google.android.apps.maps/10156} BLOCKED
+12-23 11:07:36.108   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{9aa1366 com.google.android.markup/10150} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{63786a7 com.google.android.rkpdapp/10205} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{cd56754 com.google.android.contacts/10163} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{b50c6fd com.android.server.telecom.auto_generated_rro_product__/10040} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{2b3fff2 com.android.phone.auto_generated_characteristics_rro/10016} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{5cbe643 com.google.android.overlay.googleconfig/10079} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{2cba4c0 com.android.chrome/10146} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{967d5f9 com.android.bips.auto_generated_rro_product__/10045} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{bfe293e com.google.android.apps.customization.pixel/10149} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{fbca39f com.google.android.tag/10100} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{9264cec com.google.android.overlay.permissioncontroller/10063} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{5354977 com.google.android.partnersetup/10133} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{b46d8b5 com.google.android.apps.wallpaper.nexus/10160} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{42f9b4a com.google.android.apps.nexuslauncher/10177} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{ed1dabb com.android.theme.font.notoserifsource/10044} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{7a14bd8 com.google.android.safetycenter.resources/10187} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{5d94b31 com.android.internal.display.cutout.emulation.waterfall/10025} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{b542216 com.android.internal.systemui.navbar.transparent/10069} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{8396797 com.google.android.connectivity.resources/10201} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{3cb4d84 com.android.providers.contacts.auto_generated_rro_product__/10007} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{746696d com.google.android.feedback/10174} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{46849a2 com.google.android.printservice.recommendation/10120} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{c22e633 com.google.android.apps.photos/10168} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{2e88787 com.google.android.calendar/10159} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{7a6d3a6 com.google.android.documentsui/10095} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{b71bdf0 com.android.systemui.emulation.pixel_3a_xl/10082} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{eed2f69 com.android.systemui.emulation.pixel_6_pro/10035} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{3a55dee com.android.systemui.emulation.pixel_7_pro/10061} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{41bb28f com.android.systemui.emulation.pixel_8_pro/10076} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{9ccc91c com.android.systemui.emulation.pixel_9_pro/10022} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{9205925 com.android.carrierconfig.auto_generated_rro_product__/10014} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{58d6afa com.android.devicediagnostics.auto_generated_rro_product__/10065} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{b2ae8ab com.android.providers.partnerbookmarks/10114} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{36b5b08 com.android.wallpaper.livepicker/10097} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{aa262a1 com.android.providers.telephony.auto_generated_rro_product__/10033} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{ab73cc6 com.android.phone.auto_generated_rro_vendor__/10090} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{bad6487 com.android.imsserviceentitlement/10138} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{4df1fb4 com.android.internal.emulation.pixel_9_pro_xl/10010} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{5f258fe com.google.android.healthconnect.controller/10191} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{7e187dd com.android.internal.emulation.pixel_2_xl/10000} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{45a5f52 com.android.internal.emulation.pixel_3_xl/10084} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{ef1c223 com.android.internal.emulation.pixel_4_xl/10042} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{288320 com.android.internal.emulation.pixel_fold/10013} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{3f3c4d9 com.android.bookmarkprovider/10113} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{d9b1e9e com.google.android.overlay.pixelconfigcommon/10024} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{a945d7f com.android.systemui.accessibility.accessibilitymenu.auto_generated_rro_product__/10041} BLOCKED
+12-23 11:07:36.109   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{4e2b14c com.android.systemui.emulation.pixel_3a/10077} BLOCKED
+12-23 11:07:36.113   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{352d595 com.android.systemui.emulation.pixel_4a/10057} BLOCKED
+12-23 11:07:36.113   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{d9686aa com.android.systemui.emulation.pixel_6a/10075} BLOCKED
+12-23 11:07:36.113   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{79b529b com.android.systemui.emulation.pixel_7a/10081} BLOCKED
+12-23 11:07:36.113   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{f2f9638 com.android.systemui.emulation.pixel_8a/10072} BLOCKED
+12-23 11:07:36.113   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{f90b9e1 com.google.android.settings.intelligence/10140} BLOCKED
+12-23 11:07:36.113   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{d305567 com.google.android.projection.gearhead/10134} BLOCKED
+12-23 11:07:36.113   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{e583611 com.google.android.uwb.resources/10200} BLOCKED
+12-23 11:07:36.113   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{c43ef14 com.android.cts.ctsshim/10208} BLOCKED
+12-23 11:07:36.113   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{e2e6376 com.google.android.wifi.resources/10195} BLOCKED
+12-23 11:07:36.113   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{f527d77 com.google.android.wifi.dialog/10196} BLOCKED
+12-23 11:07:36.113   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{963dde4 com.android.wallpaper/10178} BLOCKED
+12-23 11:07:36.113   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{bac28d8 com.android.microdroid.empty_payload/10203} BLOCKED
+12-23 11:07:36.113   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{f79224d com.google.android.apps.wallpaper/10175} BLOCKED
+12-23 11:07:36.113   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{3954102 com.google.android.odad/10132} BLOCKED
+12-23 11:07:36.113   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{9e77a13 com.android.settings.auto_generated_rro_product__/10062} BLOCKED
+12-23 11:07:36.113   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{c72f450 com.android.systemui.emulation.pixel_9_pro_xl/10027} BLOCKED
+12-23 11:07:36.113   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{9429649 com.android.companiondevicemanager.auto_generated_characteristics_rro/10054} BLOCKED
+12-23 11:07:36.113   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{9a6b4e com.android.internal.systemui.navbar.gestural/10012} BLOCKED
+12-23 11:07:36.113   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{ac5a46f com.google.android.apps.youtube.music/10154} BLOCKED
+12-23 11:07:36.113   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{b1b057c com.android.bluetoothmidiservice/10116} BLOCKED
+12-23 11:07:36.113   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{154e05 com.android.storagemanager.auto_generated_rro_product__/10032} BLOCKED
+12-23 11:07:36.113   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{5d77940 com.google.android.cellbroadcastreceiver/10186} BLOCKED
+12-23 11:07:36.113   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{3b5ee5a com.android.phone.auto_generated_rro_product__/10008} BLOCKED
+12-23 11:07:36.113   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{6b2188b com.android.systemui.emulation.pixel_9_pro_fold/10026} BLOCKED
+12-23 11:07:36.113   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{3d0fd68 android.auto_generated_rro_product__/10003} BLOCKED
+12-23 11:07:36.113   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{b305079 com.google.android.inputmethod.latin/10152} BLOCKED
+12-23 11:07:36.113   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{3a1c581 android.auto_generated_rro_vendor__/10087} BLOCKED
+12-23 11:07:36.113   555  1635 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{8d49626 com.google.android.apps.restore/10139} BLOCKED
+12-23 11:07:36.185  3091  3091 D nativeloader: Load /system/lib64/libwebviewchromium_plat_support.so using ns clns-9 from class loader (caller=/data/app/~~sTgRCVaSJj5R92FLCT9qfA==/com.google.android.webview-lbvM8txx9HrgUV2nQJ17vw==/WebViewGoogle.apk): ok
+12-23 11:07:36.229  3091  3152 I chromium: [INFO:variations_seed_loader.cc(66)] Failed to open file for reading.: No such file or directory (2)
+12-23 11:07:36.230  3091  3152 I cr_VariationsUtils: Failed reading seed file "/data/user/0/io.nouswake.munajat/app_webview/variations_seed_new"
+12-23 11:07:36.230  3091  3152 I chromium: [INFO:variations_seed_loader.cc(66)] Failed to open file for reading.: No such file or directory (2)
+12-23 11:07:36.230  3091  3152 I cr_VariationsUtils: Failed reading seed file "/data/user/0/io.nouswake.munajat/app_webview/variations_seed"
+12-23 11:07:36.534   555   590 I ActivityManager: Start proc 3156:com.google.android.webview:webview_service/u0a151 for service {com.google.android.webview/org.chromium.android_webview.services.VariationsSeedServer}
+12-23 11:07:36.846  3091  3169 W chromium: [WARNING:dns_config_service_android.cc(81)] Failed to read DnsConfig.
+12-23 11:07:36.865   555   590 I ActivityManager: Start proc 3176:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {io.nouswake.munajat/org.chromium.content.app.SandboxedProcessService0:0}
+12-23 11:07:37.018  3176  3176 I cr_WebViewApkApp: Launched version=124.0.6367.219 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-23 11:07:37.252  1312  1324 W gle.android.gms: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~1Feklp0EU5ZpQv5PTNmwOw==/io.nouswake.munajat-dhrQ2fsha9FyMsmP73zbyw==/base.apk' with 1 weak references
+12-23 11:07:37.361   555   590 I ActivityManager: Start proc 3240:com.google.android.webview:webview_apk/u0a151 for service {com.google.android.webview/org.chromium.android_webview.nonembedded.AwComponentUpdateService}
+12-23 11:07:37.431   555   809 D CoreBackPreview: Window{c9b4136 u0 io.nouswake.munajat/io.nouswake.munajat.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@d2103ca, mPriority=-1, mIsAnimationCallback=false}
+12-23 11:07:37.431   555  1642 D CoreBackPreview: Window{c9b4136 u0 io.nouswake.munajat/io.nouswake.munajat.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@e72593b, mPriority=0, mIsAnimationCallback=false}
+12-23 11:07:37.619  3176  3220 W chromium: [WARNING:runtime_features.cc(694)] SharedStorage for M118+ cannot be enabled in this configuration. Use --enable-features=SharedStorageAPI,SharedStorageAPIM118 in addition.
+12-23 11:07:37.621  3176  3220 W chromium: [WARNING:runtime_features.cc(730)] AttributionReportingCrossAppWeb cannot be enabled in this configuration. Use --enable-features=ConversionMeasurement,AttributionReportingCrossAppWeb in addition.
+12-23 11:07:37.800   555   577 W ziparchive: Unable to open '/data/app/~~1Feklp0EU5ZpQv5PTNmwOw==/io.nouswake.munajat-dhrQ2fsha9FyMsmP73zbyw==/base.dm': No such file or directory
+12-23 11:07:37.808   555   577 I ActivityTaskManager: Displayed io.nouswake.munajat/.MainActivity for user 0: +2s956ms
+12-23 11:07:38.009   555   674 I ImeTracker: io.nouswake.munajat:e97b6542: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-23 11:07:38.009   555   674 I ImeTracker: io.nouswake.munajat:e97b6542: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-23 11:07:38.113  1330  1330 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=io.nouswake.munajat, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-23 11:07:38.159   555  1634 W PackageConfigPersister: App-specific configuration not found for packageName: io.nouswake.munajat and userId: 0
+12-23 11:07:38.576   555   809 W InputManager-JNI: Input channel object '74979b8 Splash Screen io.nouswake.munajat (client)' was disposed without first being removed with the input manager!
+12-23 11:07:38.698  3176  3220 I chromium: [INFO:viewport_data.cc(133)] E2E_Used ViewportFitCover
+12-23 11:07:38.893  3240  3306 W cr_AWNetworkFetcherTask: 	at org.chromium.android_webview.nonembedded.NetworkFetcherTask.download(chromium-TrichromeWebViewGoogle6432.apk-stable-636771938:56)
+12-23 11:07:39.601  1077  1090 W ndroid.settings: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~1Feklp0EU5ZpQv5PTNmwOw==/io.nouswake.munajat-dhrQ2fsha9FyMsmP73zbyw==/base.apk' with 1 weak references
+12-23 11:07:39.774  1077  1090 W ndroid.settings: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~1Feklp0EU5ZpQv5PTNmwOw==/io.nouswake.munajat-dhrQ2fsha9FyMsmP73zbyw==/base.apk' with 1 weak references
+12-23 11:07:40.160  3091  3091 E chromium: [ERROR:page_load_metrics_update_dispatcher.cc(187)] Invalid first_paint (unset) for first_contentful_paint 2.882 s
+12-23 11:07:40.226  1355  1374 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~1Feklp0EU5ZpQv5PTNmwOw==/io.nouswake.munajat-dhrQ2fsha9FyMsmP73zbyw==/base.apk' with 1 weak references
+12-23 11:07:40.253  1312  1324 W gle.android.gms: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~1Feklp0EU5ZpQv5PTNmwOw==/io.nouswake.munajat-dhrQ2fsha9FyMsmP73zbyw==/base.apk' with 1 weak references
+12-23 11:07:40.458  3091  3119 I ouswake.munajat: Compiler allocated 5174KB to compile void android.view.ViewRootImpl.performTraversals()
+12-23 11:07:41.078  3091  3091 E chromium: [ERROR:page_load_metrics_update_dispatcher.cc(187)] Invalid first_paint 2.888 s for first_contentful_paint 2.882 s
+12-23 11:07:41.400  3091  3091 E chromium: [ERROR:page_load_metrics_update_dispatcher.cc(187)] Invalid first_paint 2.888 s for first_contentful_paint 2.882 s
+12-23 11:07:42.201   555  1630 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{87b3322 com.google.android.apps.messaging/10137} BLOCKED
+12-23 11:07:42.212   555  1448 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{8e4047a com.google.android.apps.safetyhub/10129} BLOCKED
+12-23 11:07:42.502  1312  1324 W gle.android.gms: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~1Feklp0EU5ZpQv5PTNmwOw==/io.nouswake.munajat-dhrQ2fsha9FyMsmP73zbyw==/base.apk' with 1 weak references
+12-23 11:07:42.861   555   613 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{94355ce com.google.android.youtube/10167} BLOCKED
+12-23 11:07:42.862   555   613 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{e158026 com.google.android.apps.maps/10156} BLOCKED
+12-23 11:07:42.862   555   613 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{63786a7 com.google.android.rkpdapp/10205} BLOCKED
+12-23 11:07:42.862   555   613 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{d7f3350 com.google.android.settings.intelligence/10140} BLOCKED
+12-23 11:07:46.181  3623  3623 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 11:07:46.200  3623  3623 I AndroidRuntime: Using default boot image
+12-23 11:07:46.200  3623  3623 I AndroidRuntime: Leaving lock profiling enabled
+12-23 11:07:46.398  3623  3623 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-23 11:07:46.522  3623  3623 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 11:07:47.131  1312  1324 W gle.android.gms: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~1Feklp0EU5ZpQv5PTNmwOw==/io.nouswake.munajat-dhrQ2fsha9FyMsmP73zbyw==/base.apk' with 1 weak references
+12-23 11:07:47.914  3623  3623 D AndroidRuntime: Shutting down VM
+12-23 11:07:48.976  1651  3739 W chromium: [1223/110748.976144:WARNING:url_request_context_config.cc(716)] Unrecognized Cronet experimental option "enable_telemetry" with params "false
+12-23 11:07:48.976  1651  3739 W chromium: 
+12-23 11:07:49.393  1651  1864 D nativeloader: Load /system/lib64/libwebviewchromium_plat_support.so using ns clns-9 from class loader (caller=/data/app/~~sTgRCVaSJj5R92FLCT9qfA==/com.google.android.webview-lbvM8txx9HrgUV2nQJ17vw==/WebViewGoogle.apk): ok
+12-23 11:07:49.478  1651  3749 I chromium: [INFO:variations_seed_loader.cc(66)] Failed to open file for reading.: No such file or directory (2)
+12-23 11:07:49.479  1651  3749 I chromium: [INFO:variations_seed_loader.cc(66)] Failed to open file for reading.: No such file or directory (2)
+12-23 11:07:49.751   555   590 I ActivityManager: Start proc 3770:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i1 for  {com.google.android.googlequicksearchbox/org.chromium.content.app.SandboxedProcessService0:0}
+12-23 11:07:49.919  3770  3770 I cr_WebViewApkApp: Launched version=124.0.6367.219 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-23 11:07:51.345  3804  3804 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 11:07:51.350  3804  3804 I AndroidRuntime: Using default boot image
+12-23 11:07:51.351  3804  3804 I AndroidRuntime: Leaving lock profiling enabled
+12-23 11:07:51.535  3804  3804 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-23 11:07:51.600  3804  3804 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 11:07:51.760  1355  1374 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~1Feklp0EU5ZpQv5PTNmwOw==/io.nouswake.munajat-dhrQ2fsha9FyMsmP73zbyw==/base.apk' with 1 weak references
+12-23 11:07:52.748  3804  3804 D AndroidRuntime: Shutting down VM
+12-23 11:07:53.313   555   613 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{4a4ffb3 com.google.android.googlequicksearchbox/10144} BLOCKED
+12-23 11:07:53.313   555   613 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{79b9970 com.google.android.apps.messaging/10137} BLOCKED
+12-23 11:07:53.313   555   613 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{2a0a4e9 com.google.android.apps.safetyhub/10129} BLOCKED
+12-23 11:07:53.800  1330  1330 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=io.nouswake.munajat, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=12000000, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-23 11:07:53.807   555  1612 W PackageConfigPersister: App-specific configuration not found for packageName: io.nouswake.munajat and userId: 0
+12-23 11:07:53.869  3091  3091 E chromium: [ERROR:page_load_metrics_update_dispatcher.cc(187)] Invalid first_paint 2.888 s for first_contentful_paint 2.882 s
+12-23 11:07:54.431  3091  3120 I ouswake.munajat: Background concurrent mark compact GC freed 3089KB AllocSpace bytes, 8(352KB) LOS objects, 49% free, 2845KB/5690KB, paused 135us,1.714ms total 171.098ms
+12-23 11:07:54.445  3091  3091 E chromium: [ERROR:page_load_metrics_update_dispatcher.cc(187)] Invalid first_paint 2.888 s for first_contentful_paint 2.882 s
+12-23 11:07:54.450  3091  3122 W ouswake.munajat: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~sTgRCVaSJj5R92FLCT9qfA==/com.google.android.webview-lbvM8txx9HrgUV2nQJ17vw==/WebViewGoogle.apk' with 2 weak references
+12-23 11:07:54.451  3091  3122 W ouswake.munajat: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/GoogleTTS/GoogleTTS.apk' with 1 weak references
+12-23 11:07:55.387  3872  3872 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 11:07:55.397  3872  3872 I AndroidRuntime: Using default boot image
+12-23 11:07:55.397  3872  3872 I AndroidRuntime: Leaving lock profiling enabled
+12-23 11:07:55.655  3872  3872 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-23 11:07:55.791  3872  3872 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 11:07:55.842  1355  1374 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~1Feklp0EU5ZpQv5PTNmwOw==/io.nouswake.munajat-dhrQ2fsha9FyMsmP73zbyw==/base.apk' with 1 weak references
+12-23 11:07:56.431  1312  3822 I cr_CronetUrlRequestContext: destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@d7faefb
+12-23 11:07:56.666  3091  3091 E chromium: [ERROR:page_load_metrics_update_dispatcher.cc(187)] Invalid first_paint 2.888 s for first_contentful_paint 2.882 s
+12-23 11:07:56.813  3091  3091 E chromium: [ERROR:page_load_metrics_update_dispatcher.cc(187)] Invalid first_paint 2.888 s for first_contentful_paint 2.882 s
+12-23 11:07:56.893  3872  3872 D AndroidRuntime: Shutting down VM
+12-23 11:07:57.607  1355  1374 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~1Feklp0EU5ZpQv5PTNmwOw==/io.nouswake.munajat-dhrQ2fsha9FyMsmP73zbyw==/base.apk' with 1 weak references
+12-23 11:07:58.845  3409  3556 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.getEnabledCronetProviders(PG:25)
+12-23 11:07:58.845  3409  3556 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.createBuilderDelegate(PG:16)
+12-23 11:07:58.845  3409  3556 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.<init>(PG:1)
+12-23 11:07:58.845  3409  3556 D StrictMode: 	at org.chromium.net.ExperimentalCronetEngine$Builder.<init>(PG:1)
+12-23 11:07:58.857  3409  3556 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.getEnabledCronetProviders(PG:25)
+12-23 11:07:58.857  3409  3556 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.createBuilderDelegate(PG:16)
+12-23 11:07:58.857  3409  3556 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.<init>(PG:1)
+12-23 11:07:58.857  3409  3556 D StrictMode: 	at org.chromium.net.ExperimentalCronetEngine$Builder.<init>(PG:1)
+12-23 11:07:58.857  3409  3556 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.getEnabledCronetProviders(PG:25)
+12-23 11:07:58.857  3409  3556 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.createBuilderDelegate(PG:16)
+12-23 11:07:58.857  3409  3556 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.<init>(PG:1)
+12-23 11:07:58.857  3409  3556 D StrictMode: 	at org.chromium.net.ExperimentalCronetEngine$Builder.<init>(PG:1)
+12-23 11:07:58.859  3409  3556 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.getEnabledCronetProviders(PG:25)
+12-23 11:07:58.859  3409  3556 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.createBuilderDelegate(PG:16)
+12-23 11:07:58.859  3409  3556 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.<init>(PG:1)
+12-23 11:07:58.859  3409  3556 D StrictMode: 	at org.chromium.net.ExperimentalCronetEngine$Builder.<init>(PG:1)
+12-23 11:07:58.859  3409  3556 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.getEnabledCronetProviders(PG:25)
+12-23 11:07:58.859  3409  3556 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.createBuilderDelegate(PG:16)
+12-23 11:07:58.859  3409  3556 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.<init>(PG:1)
+12-23 11:07:58.859  3409  3556 D StrictMode: 	at org.chromium.net.ExperimentalCronetEngine$Builder.<init>(PG:1)
+12-23 11:07:58.860  3409  3556 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.getEnabledCronetProviders(PG:25)
+12-23 11:07:58.860  3409  3556 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.createBuilderDelegate(PG:16)
+12-23 11:07:58.860  3409  3556 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.<init>(PG:1)
+12-23 11:07:58.860  3409  3556 D StrictMode: 	at org.chromium.net.ExperimentalCronetEngine$Builder.<init>(PG:1)
+12-23 11:07:59.230  3409  3944 I cr_CronetUrlRequestContext: destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@43db812
+12-23 11:07:59.870  3975  3975 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 11:07:59.875  3975  3975 I AndroidRuntime: Using default boot image
+12-23 11:07:59.875  3975  3975 I AndroidRuntime: Leaving lock profiling enabled
+12-23 11:07:59.968  3975  3975 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-23 11:08:00.015  3975  3975 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 11:08:00.583  3409  3944 I cr_CronetUrlRequestContext: destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@4d31e66
+12-23 11:08:01.168  3975  3975 D AndroidRuntime: Shutting down VM
+12-23 11:08:01.571  1355  1374 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~1Feklp0EU5ZpQv5PTNmwOw==/io.nouswake.munajat-dhrQ2fsha9FyMsmP73zbyw==/base.apk' with 1 weak references
+12-23 11:08:02.047   555  1638 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{38a827d com.google.android.settings.intelligence/10140} BLOCKED
+12-23 11:08:02.499  1077  1090 W ndroid.settings: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~1Feklp0EU5ZpQv5PTNmwOw==/io.nouswake.munajat-dhrQ2fsha9FyMsmP73zbyw==/base.apk' with 1 weak references
+12-23 11:08:03.628   555   613 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{29f1468 com.google.android.apps.messaging/10137} BLOCKED
+12-23 11:08:03.628   555   613 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{6639081 com.google.android.as/10136} BLOCKED
+12-23 11:08:03.628   555   613 I AppsFilter: interaction: PackageSetting{92057cd io.nouswake.munajat/10209} -> PackageSetting{3320526 com.google.android.settings.intelligence/10140} BLOCKED
+12-23 11:08:04.864  4094  4094 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 11:08:04.875  4094  4094 I AndroidRuntime: Using default boot image
+12-23 11:08:04.875  4094  4094 I AndroidRuntime: Leaving lock profiling enabled
+12-23 11:08:05.034  4094  4094 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-23 11:08:05.101  4094  4094 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 11:08:06.296  4094  4094 D AndroidRuntime: Shutting down VM
+12-23 11:08:07.983  3091  3091 E chromium: [ERROR:page_load_metrics_update_dispatcher.cc(187)] Invalid first_paint 2.888 s for first_contentful_paint 2.882 s
+12-23 11:08:11.711  4146  4146 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 11:08:11.729  4146  4146 I AndroidRuntime: Using default boot image
+12-23 11:08:11.731  4146  4146 I AndroidRuntime: Leaving lock profiling enabled
+12-23 11:08:11.904  4146  4146 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-23 11:08:11.983  4146  4146 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 11:08:13.349  4146  4146 D AndroidRuntime: Shutting down VM
+12-23 11:08:14.397  3091  3091 E chromium: [ERROR:page_load_metrics_update_dispatcher.cc(187)] Invalid first_paint 2.888 s for first_contentful_paint 2.882 s
+12-23 11:08:14.765  3091  3091 E chromium: [ERROR:page_load_metrics_update_dispatcher.cc(187)] Invalid first_paint 2.888 s for first_contentful_paint 2.882 s
+12-23 11:08:18.285  4234  4234 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 11:08:18.289  4234  4234 I AndroidRuntime: Using default boot image
+12-23 11:08:18.289  4234  4234 I AndroidRuntime: Leaving lock profiling enabled
+12-23 11:08:18.348  4234  4234 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-23 11:08:18.381  4234  4234 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 11:08:19.406  4234  4234 D AndroidRuntime: Shutting down VM
+12-23 11:08:20.431  1355  1374 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~1Feklp0EU5ZpQv5PTNmwOw==/io.nouswake.munajat-dhrQ2fsha9FyMsmP73zbyw==/base.apk' with 1 weak references
+12-23 11:08:20.519  3091  3091 E chromium: [ERROR:page_load_metrics_update_dispatcher.cc(187)] Invalid first_paint 2.888 s for first_contentful_paint 2.882 s
+12-23 11:08:21.032  3091  3091 E chromium: [ERROR:page_load_metrics_update_dispatcher.cc(187)] Invalid first_paint 2.888 s for first_contentful_paint 2.882 s
+12-23 11:08:21.328  3091  3091 E chromium: [ERROR:page_load_metrics_update_dispatcher.cc(187)] Invalid first_paint 2.888 s for first_contentful_paint 2.882 s
+12-23 11:08:24.218  4327  4327 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 11:08:24.222  4327  4327 I AndroidRuntime: Using default boot image
+12-23 11:08:24.222  4327  4327 I AndroidRuntime: Leaving lock profiling enabled
+12-23 11:08:24.297  4327  4327 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-23 11:08:24.336  4327  4327 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 11:08:25.371  4327  4327 D AndroidRuntime: Shutting down VM
+12-23 11:08:26.465  3091  3091 E chromium: [ERROR:page_load_metrics_update_dispatcher.cc(187)] Invalid first_paint 2.888 s for first_contentful_paint 2.882 s
+12-23 11:08:27.959  3091  3091 E chromium: [ERROR:page_load_metrics_update_dispatcher.cc(187)] Invalid first_paint 2.888 s for first_contentful_paint 2.882 s
+12-23 11:08:30.532  3091  3091 E chromium: [ERROR:page_load_metrics_update_dispatcher.cc(187)] Invalid first_paint 2.888 s for first_contentful_paint 2.882 s
+12-23 11:08:30.692  3091  3091 E chromium: [ERROR:page_load_metrics_update_dispatcher.cc(187)] Invalid first_paint 2.888 s for first_contentful_paint 2.882 s
+12-23 11:08:30.940  3091  3091 E chromium: [ERROR:page_load_metrics_update_dispatcher.cc(187)] Invalid first_paint 2.888 s for first_contentful_paint 2.882 s
+12-23 11:08:34.866  4416  4416 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 11:08:34.874  4416  4416 I AndroidRuntime: Using default boot image
+12-23 11:08:34.878  4416  4416 I AndroidRuntime: Leaving lock profiling enabled
+12-23 11:08:34.987  4416  4416 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-23 11:08:35.020  4416  4416 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 11:08:36.054  4416  4416 D AndroidRuntime: Shutting down VM
+12-23 11:08:37.614  3091  3091 E chromium: [ERROR:page_load_metrics_update_dispatcher.cc(187)] Invalid first_paint 2.888 s for first_contentful_paint 2.882 s
+12-23 11:08:38.341  3091  3091 E chromium: [ERROR:page_load_metrics_update_dispatcher.cc(187)] Invalid first_paint 2.888 s for first_contentful_paint 2.882 s
+12-23 11:08:41.487   555   993 I ActivityManager: Force stopping io.nouswake.munajat appid=10209 user=0: from pid 4486
+12-23 11:08:41.490   555   993 I ActivityManager: Killing 3091:io.nouswake.munajat/u0a209 (adj 0): stop io.nouswake.munajat due to from pid 4486
+12-23 11:08:41.497   555   993 W ActivityTaskManager: Force removing ActivityRecord{164d170 u0 io.nouswake.munajat/.MainActivity t8 f}}: app died, no saved state
+12-23 11:08:41.499   900   930 V WindowManagerShell: Transition requested (#24): android.os.BinderProxy@77ef8c4 TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=false baseIntent=Intent { flg=0x10000000 cmp=io.nouswake.munajat/.MainActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{io.nouswake.munajat/io.nouswake.munajat.MainActivity} numActivities=0 lastActiveTime=52355 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@c73d3ad} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= falseisLetterboxEducationEnabled= false isLetterboxDoubleTapEnabled= false topActivityEligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false cameraCompatTaskInfo=CameraCompatTaskInfo { cameraCompatControlState=hidden freeformCameraCompatMode=inactive}}}, pipTask = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 24 }
+12-23 11:08:41.501  3176  3176 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-23 11:08:41.547   555   993 I ActivityManager: Killing 3176:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a209i0 (adj 0): isolated not needed
+12-23 11:08:41.554   555  1824 I ImeTracker: io.nouswake.munajat:e106bf7: onRequestHide at ORIGIN_SERVER reason HIDE_REMOVE_CLIENT fromUser false
+12-23 11:08:41.554   555  1824 I ImeTracker: io.nouswake.munajat:e106bf7: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-23 11:08:41.564   555   581 W ActivityTaskManager: Unable to send transaction to client proc io.nouswake.munajat: no app thread
+12-23 11:08:41.568   555  1136 I WindowManager: WIN DEATH: Window{c9b4136 u0 io.nouswake.munajat/io.nouswake.munajat.MainActivity}
+12-23 11:08:41.568   555  1136 W InputManager-JNI: Input channel object 'c9b4136 io.nouswake.munajat/io.nouswake.munajat.MainActivity (client)' was disposed without first being removed with the input manager!
+12-23 11:08:41.570   555   993 I AppsFilter: interaction: PackageSetting{bac28d8 com.android.microdroid.empty_payload/10203} -> PackageSetting{7cd1a24 io.nouswake.munajat/10209} BLOCKED
+12-23 11:08:41.600   555  1634 V ActivityManager: Got obituary of 3091:io.nouswake.munajat
+12-23 11:08:41.620  1073  1073 D CarrierSvcBindHelper: onHandleForceStop: [io.nouswake.munajat]
+12-23 11:08:41.637   555   848 I AppWidgetServiceImpl: Updating package stopped masked state for uid 10209 package io.nouswake.munajat isStopped true
+12-23 11:08:41.819   555  1136 V SplashScreenExceptionList: SplashScreen checking exception for package io.nouswake.munajat (target sdk:35) -> false
+12-23 11:08:41.821   555  1136 I ActivityTaskManager: Add Task{a9d949c #8 type=standard A=10209:io.nouswake.munajat} to hidden list because adding Task{3b6d7b0 #9 type=standard A=10209:io.nouswake.munajat}
+12-23 11:08:41.843   555  1136 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=io.nouswake.munajat/.MainActivity} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-23 11:08:41.849  1158  1158 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=9, baseIntent=Intent { flg=0x10000000 cmp=io.nouswake.munajat/.MainActivity }
+12-23 11:08:41.859   555   640 I AppsFilter: interaction: PackageSetting{bac28d8 com.android.microdroid.empty_payload/10203} -> PackageSetting{8a9bedc io.nouswake.munajat/10209} BLOCKED
+12-23 11:08:41.868   555   848 I AppWidgetServiceImpl: Updating package stopped masked state for uid 10209 package io.nouswake.munajat isStopped false
+12-23 11:08:41.915   555   590 I ActivityManager: Start proc 4502:io.nouswake.munajat/u0a209 for next-top-activity {io.nouswake.munajat/io.nouswake.munajat.MainActivity}
+12-23 11:08:41.916  4502  4502 I ouswake.munajat: Late-enabling -Xcheck:jni
+12-23 11:08:41.964  4502  4502 I ouswake.munajat: Using CollectorTypeCMC GC.
+12-23 11:08:41.965  4502  4502 W ouswake.munajat: Unexpected CPU variant for x86: x86_64.
+12-23 11:08:41.965  4502  4502 W ouswake.munajat: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, default
+12-23 11:08:41.968   555   581 W ActivityTaskManager: Unable to send transaction to client proc io.nouswake.munajat: no app thread
+12-23 11:08:42.069  4502  4502 W ziparchive: Unable to open '/data/app/~~1Feklp0EU5ZpQv5PTNmwOw==/io.nouswake.munajat-dhrQ2fsha9FyMsmP73zbyw==/base.dm': No such file or directory
+12-23 11:08:42.069  4502  4502 W ziparchive: Unable to open '/data/app/~~1Feklp0EU5ZpQv5PTNmwOw==/io.nouswake.munajat-dhrQ2fsha9FyMsmP73zbyw==/base.dm': No such file or directory
+12-23 11:08:42.073  4502  4502 D nativeloader: Configuring clns-7 for other apk /data/app/~~1Feklp0EU5ZpQv5PTNmwOw==/io.nouswake.munajat-dhrQ2fsha9FyMsmP73zbyw==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~1Feklp0EU5ZpQv5PTNmwOw==/io.nouswake.munajat-dhrQ2fsha9FyMsmP73zbyw==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/io.nouswake.munajat
+12-23 11:08:42.231   555   577 V WindowManager: Sent Transition (#24) createdAt=12-23 11:08:41.497 via request=TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=false baseIntent=Intent { flg=0x10000000 cmp=io.nouswake.munajat/.MainActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{io.nouswake.munajat/io.nouswake.munajat.MainActivity} numActivities=0 lastActiveTime=52355 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{b7ecedc Task{a9d949c #8 type=standard A=10209:io.nouswake.munajat}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= falseisLetterboxEducationEnabled= false isLetterboxDoubleTapEnabled= false topActivityEligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false cameraCompatTaskInfo=CameraCompatTaskInfo { cameraCompatControlState=hidden freeformCameraCompatMode=inactive}}}, pipTask = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 24 }
+12-23 11:08:42.235   555   577 V WindowManager:         {WCT{RemoteToken{3e7cae7 Task{3b6d7b0 #9 type=standard A=10209:io.nouswake.munajat}}} m=OPEN f=MOVE_TO_TOP leash=Surface(name=Task=9)/@0xac0c5ce sb=Rect(0, 0 - 1080, 2280) eb=Rect(0, 0 - 1080, 2280) d=0 taskParent=-1},
+12-23 11:08:42.235   555   577 V WindowManager:         {WCT{RemoteToken{b7ecedc Task{a9d949c #8 type=standard A=10209:io.nouswake.munajat}}} m=CLOSE f=NONE leash=Surface(name=Task=8)/@0x5d979f1 sb=Rect(0, 0 - 1080, 2280) eb=Rect(0, 0 - 1080, 2280) d=0 taskParent=-1},
+12-23 11:08:42.302  4502  4502 W ouswake.munajat: Entry not found
+12-23 11:08:42.319   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{9aa9ac9 com.android.cts.priv.ctsshim/10207} BLOCKED
+12-23 11:08:42.319   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{94355ce com.google.android.youtube/10167} BLOCKED
+12-23 11:08:42.319   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{1247cef com.android.internal.display.cutout.emulation.corner/10002} BLOCKED
+12-23 11:08:42.319   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{a7433fc com.android.internal.display.cutout.emulation.double/10083} BLOCKED
+12-23 11:08:42.319   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{4a4ffb3 com.google.android.googlequicksearchbox/10144} BLOCKED
+12-23 11:08:42.319   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{c391a85 com.google.android.onetimeinitializer/10128} BLOCKED
+12-23 11:08:42.319   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{24300da com.google.android.ext.shared/10117} BLOCKED
+12-23 11:08:42.319   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{365f90b com.android.virtualmachine.res/10202} BLOCKED
+12-23 11:08:42.319   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{dce93e8 com.android.managedprovisioning.auto_generated_rro_product__/10021} BLOCKED
+12-23 11:08:42.319   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{f75da01 com.android.carrierconfig.auto_generated_rro_vendor__/10088} BLOCKED
+12-23 11:08:42.319   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{b6050a6 com.google.android.server.deviceconfig.resources/10189} BLOCKED
+12-23 11:08:42.320   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{6f91ae7 com.android.systemui.emulation.pixel_3_xl/10043} BLOCKED
+12-23 11:08:42.320   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{3ed0694 com.android.systemui.emulation.pixel_4_xl/10068} BLOCKED
+12-23 11:08:42.323   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{e65153d com.android.systemui.emulation.pixel_fold/10019} BLOCKED
+12-23 11:08:42.323   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{7b0d132 com.android.providers.telephony.auto_generated_characteristics_rro/10017} BLOCKED
+12-23 11:08:42.323   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{4b27e83 com.android.simappdialog.auto_generated_rro_product__/10009} BLOCKED
+12-23 11:08:42.323   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{eddf800 com.android.htmlviewer/10115} BLOCKED
+12-23 11:08:42.324   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{612c839 com.google.android.health.connect.backuprestore/10192} BLOCKED
+12-23 11:08:42.324   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{416ce7e com.android.systemui.auto_generated_rro_product__/10047} BLOCKED
+12-23 11:08:42.324   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{29f1468 com.google.android.apps.messaging/10137} BLOCKED
+12-23 11:08:42.324   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{12a942c com.google.android.soundpicker/10162} BLOCKED
+12-23 11:08:42.324   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{e4eaef5 com.google.android.marvin.talkbackoverlay/10085} BLOCKED
+12-23 11:08:42.324   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{74d548a com.google.android.configupdater/10135} BLOCKED
+12-23 11:08:42.324   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{86b3afb com.android.internal.emulation.pixel_3a_xl/10020} BLOCKED
+12-23 11:08:42.324   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{ac2c718 com.android.internal.emulation.pixel_6_pro/10067} BLOCKED
+12-23 11:08:42.324   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{2284571 com.android.internal.emulation.pixel_7_pro/10074} BLOCKED
+12-23 11:08:42.324   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{6b42f56 com.android.internal.emulation.pixel_8_pro/10059} BLOCKED
+12-23 11:08:42.324   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{3a88bd7 com.android.internal.emulation.pixel_9_pro/10036} BLOCKED
+12-23 11:08:42.324   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{8a93cc4 com.android.internal.emulation.pixel_3a/10006} BLOCKED
+12-23 11:08:42.324   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{42ac7ad com.android.internal.emulation.pixel_4a/10039} BLOCKED
+12-23 11:08:42.324   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{bdbeae2 com.android.internal.emulation.pixel_6a/10078} BLOCKED
+12-23 11:08:42.324   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{b000e73 com.android.internal.emulation.pixel_7a/10073} BLOCKED
+12-23 11:08:42.324   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{35f6130 com.android.internal.emulation.pixel_8a/10005} BLOCKED
+12-23 11:08:42.324   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{a5931a9 com.google.android.overlay.googlewebview/10049} BLOCKED
+12-23 11:08:42.324   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{2a0a4e9 com.google.android.apps.safetyhub/10129} BLOCKED
+12-23 11:08:42.324   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{9431ecf com.google.android.hotspot2.osulogin/10197} BLOCKED
+12-23 11:08:42.324   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{811605c com.android.simappdialog/10121} BLOCKED
+12-23 11:08:42.324   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{dea3f65 com.android.internal.display.cutout.emulation.hole/10052} BLOCKED
+12-23 11:08:42.324   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{92bf43a com.android.internal.display.cutout.emulation.tall/10004} BLOCKED
+12-23 11:08:42.324   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{afcd8eb com.android.internal.systemui.navbar.threebutton/10064} BLOCKED
+12-23 11:08:42.324   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{24572fd com.android.camera2/10157} BLOCKED
+12-23 11:08:42.324   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{8822648 com.android.internal.ranchu.commonoverlay/10051} BLOCKED
+12-23 11:08:42.324   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{ac46ce1 com.android.systemui.auto_generated_rro_vendor__/10089} BLOCKED
+12-23 11:08:42.324   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{5d51a06 com.google.android.deskclock/10148} BLOCKED
+12-23 11:08:42.324   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{4e18c7 com.android.internal.systemui.navbar.twobutton/10001} BLOCKED
+12-23 11:08:42.324   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{6639081 com.google.android.as/10136} BLOCKED
+12-23 11:08:42.324   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{db75ef4 com.google.android.gm/10164} BLOCKED
+12-23 11:08:42.324   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{ab9f61d com.android.compos.payload/10204} BLOCKED
+12-23 11:08:42.324   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{198d092 com.android.systemui.emulation.pixel_3/10037} BLOCKED
+12-23 11:08:42.324   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{897a63 com.android.systemui.emulation.pixel_4/10031} BLOCKED
+12-23 11:08:42.324   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{9657660 com.android.systemui.emulation.pixel_5/10071} BLOCKED
+12-23 11:08:42.324   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{884d719 com.android.systemui.emulation.pixel_6/10038} BLOCKED
+12-23 11:08:42.324   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{6f63de com.android.systemui.emulation.pixel_7/10046} BLOCKED
+12-23 11:08:42.324   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{b8f59bf com.android.systemui.emulation.pixel_8/10058} BLOCKED
+12-23 11:08:42.324   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{21b988c com.android.systemui.emulation.pixel_9/10034} BLOCKED
+12-23 11:08:42.324   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{682cbd5 com.android.printspooler/10127} BLOCKED
+12-23 11:08:42.324   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{b89dfea com.google.android.connectivity.resources.goldfish.overlay/10086} BLOCKED
+12-23 11:08:42.324   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{4e9d2db com.android.dreams.basic/10112} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{62fb178 com.google.android.networkstack.tethering.emulator/10029} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{5315051 com.android.providers.settings.auto_generated_rro_product__/10080} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{c1e10b6 com.google.android.as.oss/10131} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{4a8c1b7 com.android.traceur.auto_generated_rro_product__/10028} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{16a6d24 com.android.internal.emulation.pixel_9_pro_fold/10053} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{5a4e4bd com.google.android.devicelockcontroller/10206} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{569a08d com.google.android.dialer/10130} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{6f28242 com.android.internal.emulation.pixel_3/10018} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{9fdc253 com.android.internal.emulation.pixel_4/10055} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{1733790 com.android.internal.emulation.pixel_5/10060} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{25cb889 com.android.internal.emulation.pixel_6/10023} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{4aa808e com.android.internal.emulation.pixel_7/10015} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{b9830af com.android.internal.emulation.pixel_8/10030} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{4fc3cbc com.android.internal.emulation.pixel_9/10056} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{f4f5445 com.google.android.captiveportallogin/10119} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{2d2179a android.auto_generated_characteristics_rro/10050} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{1c128cb com.google.android.appsearch.apk/10185} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{1ae68a8 com.android.musicfx/10093} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{515efc1 com.google.android.apps.docs/10158} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{e158026 com.google.android.apps.maps/10156} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{9aa1366 com.google.android.markup/10150} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{63786a7 com.google.android.rkpdapp/10205} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{cd56754 com.google.android.contacts/10163} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{b50c6fd com.android.server.telecom.auto_generated_rro_product__/10040} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{2b3fff2 com.android.phone.auto_generated_characteristics_rro/10016} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{5cbe643 com.google.android.overlay.googleconfig/10079} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{2cba4c0 com.android.chrome/10146} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{967d5f9 com.android.bips.auto_generated_rro_product__/10045} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{bfe293e com.google.android.apps.customization.pixel/10149} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{fbca39f com.google.android.tag/10100} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{9264cec com.google.android.overlay.permissioncontroller/10063} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{5354977 com.google.android.partnersetup/10133} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{b46d8b5 com.google.android.apps.wallpaper.nexus/10160} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{42f9b4a com.google.android.apps.nexuslauncher/10177} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{ed1dabb com.android.theme.font.notoserifsource/10044} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{7a14bd8 com.google.android.safetycenter.resources/10187} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{5d94b31 com.android.internal.display.cutout.emulation.waterfall/10025} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{b542216 com.android.internal.systemui.navbar.transparent/10069} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{8396797 com.google.android.connectivity.resources/10201} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{3cb4d84 com.android.providers.contacts.auto_generated_rro_product__/10007} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{746696d com.google.android.feedback/10174} BLOCKED
+12-23 11:08:42.325   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{46849a2 com.google.android.printservice.recommendation/10120} BLOCKED
+12-23 11:08:42.326   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{c22e633 com.google.android.apps.photos/10168} BLOCKED
+12-23 11:08:42.326   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{2e88787 com.google.android.calendar/10159} BLOCKED
+12-23 11:08:42.329   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{7a6d3a6 com.google.android.documentsui/10095} BLOCKED
+12-23 11:08:42.329   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{b71bdf0 com.android.systemui.emulation.pixel_3a_xl/10082} BLOCKED
+12-23 11:08:42.329   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{eed2f69 com.android.systemui.emulation.pixel_6_pro/10035} BLOCKED
+12-23 11:08:42.329   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{3a55dee com.android.systemui.emulation.pixel_7_pro/10061} BLOCKED
+12-23 11:08:42.329   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{41bb28f com.android.systemui.emulation.pixel_8_pro/10076} BLOCKED
+12-23 11:08:42.329   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{9ccc91c com.android.systemui.emulation.pixel_9_pro/10022} BLOCKED
+12-23 11:08:42.329   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{9205925 com.android.carrierconfig.auto_generated_rro_product__/10014} BLOCKED
+12-23 11:08:42.329   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{58d6afa com.android.devicediagnostics.auto_generated_rro_product__/10065} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{b2ae8ab com.android.providers.partnerbookmarks/10114} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{36b5b08 com.android.wallpaper.livepicker/10097} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{aa262a1 com.android.providers.telephony.auto_generated_rro_product__/10033} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{ab73cc6 com.android.phone.auto_generated_rro_vendor__/10090} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{bad6487 com.android.imsserviceentitlement/10138} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{4df1fb4 com.android.internal.emulation.pixel_9_pro_xl/10010} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{5f258fe com.google.android.healthconnect.controller/10191} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{7e187dd com.android.internal.emulation.pixel_2_xl/10000} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{45a5f52 com.android.internal.emulation.pixel_3_xl/10084} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{ef1c223 com.android.internal.emulation.pixel_4_xl/10042} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{288320 com.android.internal.emulation.pixel_fold/10013} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{3f3c4d9 com.android.bookmarkprovider/10113} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{d9b1e9e com.google.android.overlay.pixelconfigcommon/10024} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{a945d7f com.android.systemui.accessibility.accessibilitymenu.auto_generated_rro_product__/10041} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{4e2b14c com.android.systemui.emulation.pixel_3a/10077} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{352d595 com.android.systemui.emulation.pixel_4a/10057} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{d9686aa com.android.systemui.emulation.pixel_6a/10075} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{79b529b com.android.systemui.emulation.pixel_7a/10081} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{f2f9638 com.android.systemui.emulation.pixel_8a/10072} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{3320526 com.google.android.settings.intelligence/10140} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{d305567 com.google.android.projection.gearhead/10134} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{e583611 com.google.android.uwb.resources/10200} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{c43ef14 com.android.cts.ctsshim/10208} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{e2e6376 com.google.android.wifi.resources/10195} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{f527d77 com.google.android.wifi.dialog/10196} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{963dde4 com.android.wallpaper/10178} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{bac28d8 com.android.microdroid.empty_payload/10203} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{f79224d com.google.android.apps.wallpaper/10175} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{3954102 com.google.android.odad/10132} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{9e77a13 com.android.settings.auto_generated_rro_product__/10062} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{c72f450 com.android.systemui.emulation.pixel_9_pro_xl/10027} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{9429649 com.android.companiondevicemanager.auto_generated_characteristics_rro/10054} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{9a6b4e com.android.internal.systemui.navbar.gestural/10012} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{ac5a46f com.google.android.apps.youtube.music/10154} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{b1b057c com.android.bluetoothmidiservice/10116} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{154e05 com.android.storagemanager.auto_generated_rro_product__/10032} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{5d77940 com.google.android.cellbroadcastreceiver/10186} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{3b5ee5a com.android.phone.auto_generated_rro_product__/10008} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{6b2188b com.android.systemui.emulation.pixel_9_pro_fold/10026} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{3d0fd68 android.auto_generated_rro_product__/10003} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{b305079 com.google.android.inputmethod.latin/10152} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{3a1c581 android.auto_generated_rro_vendor__/10087} BLOCKED
+12-23 11:08:42.330   555   993 I AppsFilter: interaction: PackageSetting{8a9bedc io.nouswake.munajat/10209} -> PackageSetting{8d49626 com.google.android.apps.restore/10139} BLOCKED
+12-23 11:08:42.993   555  1634 W WindowManager: Exception thrown during dispatchAppVisibility Window{c9b4136 u0 io.nouswake.munajat/io.nouswake.munajat.MainActivity EXITING}
+12-23 11:08:43.330  4502  4502 D nativeloader: Load /system/lib64/libwebviewchromium_plat_support.so using ns clns-9 from class loader (caller=/data/app/~~sTgRCVaSJj5R92FLCT9qfA==/com.google.android.webview-lbvM8txx9HrgUV2nQJ17vw==/WebViewGoogle.apk): ok
+12-23 11:08:43.445  4502  4533 E chromium: [1223/110843.432014:ERROR:variations_seed_loader.cc(37)] Seed missing signature.
+12-23 11:08:43.445  4502  4533 I cr_VariationsUtils: Failed reading seed file "/data/user/0/io.nouswake.munajat/app_webview/variations_seed_new"
+12-23 11:08:43.450  4502  4533 I chromium: [INFO:variations_seed_loader.cc(66)] Failed to open file for reading.: No such file or directory (2)
+12-23 11:08:43.451  4502  4533 I cr_VariationsUtils: Failed reading seed file "/data/user/0/io.nouswake.munajat/app_webview/variations_seed"
+12-23 11:08:43.636   555   590 I ActivityManager: Start proc 4536:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i2 for  {io.nouswake.munajat/org.chromium.content.app.SandboxedProcessService0:0}
+12-23 11:08:43.676  4536  4536 I cr_WebViewApkApp: Launched version=124.0.6367.219 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-23 11:08:43.677  4502  4540 W chromium: [WARNING:dns_config_service_android.cc(81)] Failed to read DnsConfig.
+12-23 11:08:43.722  4502  4548 E chromium: [ERROR:simple_file_enumerator.cc(21)] opendir /data/user/0/io.nouswake.munajat/cache/WebView/Default/HTTP Cache/Code Cache/js: No such file or directory (2)
+12-23 11:08:43.723  4502  4548 E chromium: [ERROR:simple_index_file.cc(614)] Could not reconstruct index from disk
+12-23 11:08:43.880  4536  4556 W chromium: [WARNING:runtime_features.cc(694)] SharedStorage for M118+ cannot be enabled in this configuration. Use --enable-features=SharedStorageAPI,SharedStorageAPIM118 in addition.
+12-23 11:08:43.880  4536  4556 W chromium: [WARNING:runtime_features.cc(730)] AttributionReportingCrossAppWeb cannot be enabled in this configuration. Use --enable-features=ConversionMeasurement,AttributionReportingCrossAppWeb in addition.
+12-23 11:08:43.956   555   640 D CoreBackPreview: Window{6f4f4d9 u0 io.nouswake.munajat/io.nouswake.munajat.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@a952d77, mPriority=-1, mIsAnimationCallback=false}
+12-23 11:08:43.956   555   640 D CoreBackPreview: Window{6f4f4d9 u0 io.nouswake.munajat/io.nouswake.munajat.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@668cde4, mPriority=0, mIsAnimationCallback=false}
+12-23 11:08:44.186   555   577 W ziparchive: Unable to open '/data/app/~~1Feklp0EU5ZpQv5PTNmwOw==/io.nouswake.munajat-dhrQ2fsha9FyMsmP73zbyw==/base.dm': No such file or directory
+12-23 11:08:44.214   555   577 I ActivityTaskManager: Displayed io.nouswake.munajat/.MainActivity for user 0: +2s495ms
+12-23 11:08:44.259   555   674 I ImeTracker: io.nouswake.munajat:f009d9bf: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-23 11:08:44.259   555   674 I ImeTracker: io.nouswake.munajat:f009d9bf: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-23 11:08:44.268  1330  1330 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=io.nouswake.munajat, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-23 11:08:44.479  4536  4556 I chromium: [INFO:viewport_data.cc(133)] E2E_Used ViewportFitCover
+12-23 11:08:44.691   555   993 W InputManager-JNI: Input channel object '2d0d74 Splash Screen io.nouswake.munajat (client)' was disposed without first being removed with the input manager!
+12-23 11:08:44.725   555  1634 W PackageConfigPersister: App-specific configuration not found for packageName: io.nouswake.munajat and userId: 0
+12-23 11:08:45.428  4502  4507 I ouswake.munajat: Compiler allocated 5174KB to compile void android.view.ViewRootImpl.performTraversals()
+12-23 11:08:49.341  4602  4602 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 11:08:49.354  4602  4602 I AndroidRuntime: Using default boot image
+12-23 11:08:49.354  4602  4602 I AndroidRuntime: Leaving lock profiling enabled
+12-23 11:08:49.450  4602  4602 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-23 11:08:49.478  4602  4602 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 11:08:50.558  4602  4602 D AndroidRuntime: Shutting down VM
+12-23 11:08:58.442  4622  4622 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 11:08:58.446  4622  4622 I AndroidRuntime: Using default boot image
+12-23 11:08:58.446  4622  4622 I AndroidRuntime: Leaving lock profiling enabled
+12-23 11:08:58.491  4622  4622 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-23 11:08:58.512  4622  4622 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 11:08:59.543  4622  4622 D AndroidRuntime: Shutting down VM
+12-23 11:09:00.402  1330  1330 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=io.nouswake.munajat, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=12000000, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-23 11:09:00.403   555   809 W PackageConfigPersister: App-specific configuration not found for packageName: io.nouswake.munajat and userId: 0
+12-23 11:09:00.751  4502  4510 W ouswake.munajat: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~sTgRCVaSJj5R92FLCT9qfA==/com.google.android.webview-lbvM8txx9HrgUV2nQJ17vw==/WebViewGoogle.apk' with 2 weak references
+12-23 11:09:00.752  4502  4510 W ouswake.munajat: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/GoogleTTS/GoogleTTS.apk' with 1 weak references
+12-23 11:09:04.158  4647  4647 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 11:09:04.161  4647  4647 I AndroidRuntime: Using default boot image
+12-23 11:09:04.161  4647  4647 I AndroidRuntime: Leaving lock profiling enabled
+12-23 11:09:04.208  4647  4647 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-23 11:09:04.228  4647  4647 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 11:09:05.257  4647  4647 D AndroidRuntime: Shutting down VM
+12-23 11:09:06.141  4664  4664 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 11:09:06.144  4664  4664 I AndroidRuntime: Using default boot image
+12-23 11:09:06.144  4664  4664 I AndroidRuntime: Leaving lock profiling enabled
+12-23 11:09:06.192  4664  4664 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-23 11:09:06.214  4664  4664 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 11:09:07.249  4664  4664 D AndroidRuntime: Shutting down VM
+12-23 11:09:09.656  4688  4688 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 11:09:09.658  4688  4688 I AndroidRuntime: Using default boot image
+12-23 11:09:09.658  4688  4688 I AndroidRuntime: Leaving lock profiling enabled
+12-23 11:09:09.703  4688  4688 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-23 11:09:09.723  4688  4688 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 11:09:10.740  4688  4688 D AndroidRuntime: Shutting down VM
+12-23 11:09:15.363  4755  4755 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 11:09:15.366  4755  4755 I AndroidRuntime: Using default boot image
+12-23 11:09:15.366  4755  4755 I AndroidRuntime: Leaving lock profiling enabled
+12-23 11:09:15.412  4755  4755 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-23 11:09:15.434  4755  4755 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 11:09:16.446  4755  4755 D AndroidRuntime: Shutting down VM

@@ -19,6 +19,7 @@ jobs:
           for f in app search icons data; do node --check app/src/main/assets/$f.js; done
           pip install playwright
           CHROME=$(which google-chrome) python3 tools/ui_test.py
+          CHROME=$(which google-chrome) python3 tools/fit_test.py
       - name: Use runner Android SDK
         run: |
           if [[ ! -f "$ANDROID_HOME/platforms/android-35/android.jar" || ! -x "$ANDROID_HOME/build-tools/35.0.0/apksigner" ]]; then

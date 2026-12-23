@@ -27,7 +27,7 @@ The Android workflow here builds **unsigned** and debug copies for testing. The 
 | Screens | `app/src/main/assets/app.js` and `style.css` |
 | Android parts | `app/src/main/java/io/nouswake/munajat/MainActivity.java` |
 
-Check the screens with `python3 tools/ui_test.py pictures` (needs Playwright and Chrome). Check a phone with `python3 tools/phone_test.py app.apk pictures`.
+Check the screens with `python3 tools/ui_test.py pictures` (needs Playwright and Chrome). `python3 tools/fit_test.py` looks for text that is cut off, on small and large phones. Check a phone with `python3 tools/phone_test.py app.apk pictures`.
 
 ## Release
 

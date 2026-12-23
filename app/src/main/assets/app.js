@@ -13,7 +13,7 @@ const save=()=>{try{localStorage.setItem('munajat',JSON.stringify(S))}catch(e){}
 const en=t=>S.en&&!S.gran&&t?`<span class="en">${t}</span>`:'';
 const BG={red:'#fdf3f3',dawn:'#edf3fc',garden:'#f1f7ec',night:'#121738'};
 function look(){
-  root.dataset.theme=S.theme;root.classList.toggle('gran',S.gran);root.style.setProperty('--sz',S.sz);
+  root.dataset.theme=S.theme;root.classList.toggle('gran',S.gran);root.style.setProperty('--sz',S.sz);root.style.setProperty('--tz',S.sz>1?1+(S.sz-1)*(S.gran?.35:.5):S.sz);
   if(N)N.bars(BG[S.theme],S.theme=='night');
 }
 const GRADE={

@@ -55,6 +55,22 @@ with sync_playwright() as p:
     bad=g.evaluate("D.duas.filter(d=>{const h=pageHtml(d);return /undefined|NaN/.test(h)}).map(d=>d.id)");assert not bad,bad
     # saved choices survive a restart
     g.reload();g.wait_for_timeout(600);assert g.evaluate("S.gran&&S.favs.length==1")
+    # new versions, with a stand-in for the Android side
+    def phone(newest,start='{}'):
+        c=b.new_context(viewport=dict(width=393,height=851),device_scale_factor=1.5,has_touch=True,is_mobile=True);g=c.new_page()
+        g.on('pageerror',lambda e:errs.append(str(e)))
+        g.add_init_script("window.asks=0;window.got='';window.Native=new Proxy({version:()=>'1.9.0',newest:()=>{asks++;setTimeout(()=>newestIs('%s'),50)},getNew:v=>{got=v}},{get:(t,k)=>t[k]||(()=>{})});if(!localStorage.munajat)localStorage.munajat=JSON.stringify(%s)"%(newest,start))
+        g.goto(URL);g.wait_for_timeout(900);return g
+    g=phone('1.10.0','{met:true}');assert g.locator('.upd').count()==1;pic('new-version');wide()
+    g.click('[data-getnew]');assert g.evaluate('got')=='1.10.0'
+    g.reload();g.wait_for_timeout(900);assert g.evaluate('asks')==0 and g.locator('.upd').count()==1   # asks once a day, still tells
+    g.click('[data-later]');assert g.locator('.upd').count()==0
+    g.click('#tabs [data-tab=set]');g.wait_for_timeout(700);g.locator('[data-getnew]').scroll_into_view_if_needed();pic('new-version-settings');wide()
+    g=phone('1.10.0','{met:true,gran:true}');assert g.locator('.upd').count()==1;pic('new-version-grandma');wide()
+    g=phone('1.9.0','{met:true}');assert g.locator('.upd').count()==0
+    g.click('#tabs [data-tab=set]');g.wait_for_timeout(700);g.click('[data-seek]');g.wait_for_timeout(400);assert 'உங்களிடம்' in g.inner_text('#toast');pic('up-to-date')
+    g=phone('','{met:true}');assert g.locator('.upd').count()==0 and g.evaluate('S.upd.day')==0
+    g=phone('0.0.0','{met:true,favs:["zidni"]}');assert g.locator('.upd').count()==0 and g.evaluate('S.favs.length')==1
     b.close()
 assert not errs,errs
 print('all screens fine')

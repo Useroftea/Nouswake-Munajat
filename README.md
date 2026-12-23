@@ -2,11 +2,11 @@
 
 # முனாஜாத் · Munajat
 
-A Tamil-first dua app for Android, by NOUSWAKE. 237 duas with full tashkil, pronunciation, Tamil and English meanings, who said each one, and how authentic it is. It works offline and has no internet permission.
+A Tamil-first dua app for Android, by NOUSWAKE. 237 duas with full tashkil, pronunciation, Tamil and English meanings, who said each one, and how authentic it is. It works offline. The only thing it goes online for is asking GitHub, once a day, whether a newer version is out.
 
 ## Install
 
-Send the signed `Munajat-1.0.0.apk` to the phone, open it and allow the install. Android 8 or newer. Favourites and settings stay on the phone.
+Download the APK from [the newest release](https://github.com/Useroftea/Nouswake-Munajat/releases/latest) on the phone, open it and allow the install. Android 8 or newer. Favourites and settings stay on the phone.
 
 The Android workflow here builds **unsigned** and debug copies for testing. The signing key is not in this repository.
 
@@ -32,5 +32,7 @@ Check the screens with `python3 tools/ui_test.py pictures` (needs Playwright and
 ## Release
 
 Raise `versionCode` and `versionName` in `app/build.gradle`. With JDK 17 and Android SDK 35, set `MUNAJAT_KEYSTORE` and `MUNAJAT_KEY_PASSWORD`, then run `bash gradlew assembleRelease`. Always use the same key, or phones will refuse the update.
+
+Then make a GitHub release with the tag `v1.2.3` and attach the signed file as `Munajat-1.2.3.apk`. Both names matter: installed apps read the version from the tag and download the file by that name. Within a day they offer it to people, who tap to install.
 
 Fonts: Arima, Anek Tamil, Noto Sans and Scheherazade New (SIL Open Font License). Icons: Lucide (ISC).

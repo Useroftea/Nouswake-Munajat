@@ -6,8 +6,9 @@ android {
         applicationId 'io.nouswake.munajat'
         minSdk 26
         targetSdk 35
-        versionCode 1
-        versionName '1.0.0'
+        versionCode 2
+        versionName '1.1.0'
+        resValue 'string', 'releases', 'https://github.com/Useroftea/Nouswake-Munajat/releases'
     }
     signingConfigs {
         if (System.getenv('MUNAJAT_KEYSTORE')) {
@@ -20,6 +21,8 @@ android {
         }
     }
     buildTypes {
+        // test copies look at a busy public project, so the phone test always has a newer version to find
+        debug { resValue 'string', 'releases', 'https://github.com/cli/cli/releases' }
         release { if (System.getenv('MUNAJAT_KEYSTORE')) signingConfig signingConfigs.family }
     }
     compileOptions {

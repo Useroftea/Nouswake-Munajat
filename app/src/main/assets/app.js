@@ -6,7 +6,7 @@ const ic=(n,c='')=>`<svg class="i ${c}" viewBox="0 0 24 24" aria-hidden="true">$
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 
 /* ---------- saved choices ---------- */
-const base={theme:'red',gran:false,en:false,say:'ta',sz:1,favs:[],met:false};
+const base={theme:'red',gran:false,en:false,say:'ta',sz:1,favs:[],met:false,upd:{day:0,v:'',later:0}};
 let S={...base};
 try{Object.assign(S,JSON.parse(localStorage.getItem('munajat')||'{}'))}catch(e){}
 const save=()=>{try{localStorage.setItem('munajat',JSON.stringify(S))}catch(e){}};
@@ -94,6 +94,28 @@ function paintTabs(){
   tabs.querySelectorAll('button').forEach(b=>b.dataset.tab==k?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));
 }
 
+/* ---------- new versions ---------- */
+const DAY=864e5,num=v=>v.split('.').reduce((a,x)=>a*1000+ +x,0);
+const newer=()=>N&&S.upd.v&&num(S.upd.v)>num(N.version())?S.upd.v:'';
+let asked=false,seeking=false;
+function seek(byHand){                                         // once a day by itself, or when the button is pressed
+  if(!N||!N.newest||seeking||!byHand&&Date.now()-S.upd.day<DAY)return;
+  asked=!!byHand;seeking=true;N.newest();
+}
+window.newestIs=v=>{
+  seeking=false;const mine=asked;asked=false;
+  if(!v){if(mine)toast('இணைய இணைப்பு இல்லை. பிறகு முயலுங்கள்');return}
+  const had=newer();S.upd={...S.upd,v,day:Date.now()};save();
+  if(mine)toast(newer()?'புதிய பதிப்பு வந்துள்ளது':'உங்களிடம் புதிய பதிப்பே உள்ளது');
+  if(newer()!=had&&(cur().k=='home'||cur().k=='set'))again();
+};
+window.noBrowser=()=>toast('பதிவிறக்க உலாவி (browser) தேவை');
+const updBtn=v=>`<button class="get press" data-getnew="${v}">பதிவிறக்கு${en(' Download')}</button>`;
+function updCard(){
+  const v=newer();if(!v||Date.now()<S.upd.later)return'';
+  return `<div class="upd"><h2>புதிய பதிப்பு வந்துள்ளது</h2>${en('A new version is ready')}<p>பதிவிறக்கிய பிறகு “நிறுவு” (Install) என்பதை அழுத்துங்கள். உங்கள் பிடித்தவை அப்படியே இருக்கும்.</p><div>${updBtn(v)}<button class="press" data-later>பின்னர்${en(' Later')}</button></div></div>`;
+}
+
 /* ---------- lists ---------- */
 const row=(d,i=0,pop=true)=>`<button class="row ${pop&&i<9?'pop':''}" style="animation-delay:${i*35}ms" data-dua="${d.id}"><h3>${d.tt}</h3>${en(d.te)}<span class="a">${d.ar.replace(/\n/g,' ')}</span><span class="m">${badge(d.g)}<span>${D.people[d.p][S.en&&!S.gran?1:0]}</span></span></button>`;
 const none=(i,h,p,b='')=>`<div class="none pop">${ic(i,'big')}<h2>${h}</h2><p>${p}</p>${b}</div>`;
@@ -110,14 +132,14 @@ home(){
   const gb=`<div class="brand"><h1>முனாஜாத்</h1><button class="granbtn press" data-gran aria-pressed="${S.gran}">${ic('oldage')}<span>பாட்டி</span></button></div>`;
   if(S.gran){
     const T=[['morning','காலை துஆ'],['evening','மாலை துஆ'],['sleep','உறங்கும் முன்'],['pain','உடல் வலி'],['sick','நோய்'],['anxiety','மனக் கவலை'],['afterprayer','தொழுகைக்குப் பின்'],['children','பிள்ளைகள்'],['repent','பாவமன்னிப்பு'],['oldage','முதுமையில்'],['food','உண்ணும்போது'],['travel','பயணம்'],['loss','இறந்தவருக்காக']];
-    view.innerHTML=`<div class="scr">${gb}${hero()}<div class="wrap"><div class="tiles">
+    view.innerHTML=`<div class="scr">${gb}${hero()}<div class="wrap">${updCard()}<div class="tiles">
       <button class="fav press" data-tab="favs">${ic('_fav')}<b>எனக்குப் பிடித்தவை</b></button>
       ${T.map(([c,t],i)=>`<button class="press pop" style="animation-delay:${200+i*40}ms" data-cat="${c}">${ic(c)}<b>${t}</b></button>`).join('')}
       <button class="press" data-go="all">${ic('all')}<b>எல்லா வகைகளும்</b></button></div></div></div>`;
     return;
   }
   const has=c=>D.duas.some(d=>d.c.includes(c));
-  view.innerHTML=`<div class="scr">${gb}${hero()}<div class="wrap">
+  view.innerHTML=`<div class="scr">${gb}${hero()}<div class="wrap">${updCard()}
     <button class="find press" data-tab="search">${ic('_search')}<span>துஆவைத் தேடுங்கள்: கவலை, travel, Yunus…</span></button>
     <section class="sec"><h2>இப்போது உங்கள் மனம் எப்படி இருக்கிறது?${en('How are you feeling right now?')}</h2><div class="moods">
       ${D.cats.filter(c=>c[1]=='feel').map((c,i)=>`<button class="press pop" style="animation-delay:${250+i*35}ms" data-cat="${c[0]}">${ic(c[0])}<span>${c[2+1-1]}${en(c[3])}</span></button>`).join('')}</div></section>
@@ -246,7 +268,8 @@ function settings(){
   <div class="set"><h2>${both('துஆ எழுத்து அளவு','Text size')}</h2>${sizer()}</div>
   <div class="set"><h2>${both('ஆதாரத் தரம்','How authentic is it?')}</h2><p class="h">ஒவ்வொரு துஆவிலும் இந்த அடையாளங்களில் ஒன்று இருக்கும்.</p>${Object.entries(GRADE).map(([k,g])=>`<div class="gl"><span class="badge b-${k}">${g[0]}</span><span>${g[2]}${en(`<br>${g[3]}`)}</span></div>`).join('')}</div>
   <div class="set"><h2>${both('உச்சரிப்பைப் பற்றி','About the pronunciation')}</h2><p class="h">தமிழ் எழுத்துகள் அரபு ஒலிகளை முழுமையாகக் காட்ட முடியாது. உதாரணமாக ஸ, ஹ, த ஆகியவை பல அரபு எழுத்துகளைக் குறிக்கும். முடிந்தவரை அரபியைப் பார்த்து ஓதுங்கள்; சரியாக ஓதத் தெரிந்தவரிடம் ஒருமுறை கேட்டுக்கொள்ளுங்கள்.</p></div>
-  <p class="foot">முனாஜாத் ${N?N.version():'1.0'}<br>${D.duas.length} துஆக்கள். இணையம் தேவையில்லை.<br>NOUSWAKE</p></div></div>`;
+  ${N&&N.newest?`<div class="set"><h2>${both('புதிய பதிப்பு','Updates')}</h2><p class="h">${newer()?`பதிப்பு ${newer()} வந்துள்ளது. பதிவிறக்கிய பிறகு “நிறுவு” (Install) என்பதை அழுத்துங்கள்.`:'புதிய பதிப்பு வந்தால் ஆப் தானாகவே சொல்லும். இதற்கு மட்டுமே இணையம் தேவை.'}</p><div class="opts">${newer()?updBtn(newer()):`<button class="press" data-seek>இப்போது பார்${en(' Check now')}</button>`}</div></div>`:''}
+  <p class="foot">முனாஜாத் ${N?N.version():''}<br>${D.duas.length} துஆக்கள். துஆக்களைப் படிக்க இணையம் தேவையில்லை.<br>NOUSWAKE</p></div></div>`;
 }
 const sizer=()=>`<div class="size"><button class="ib press" data-size="-1" aria-label="சிறியதாக்கு">${ic('_minus')}</button><span class="demo">رَبِّ زِدْنِي عِلْمًا</span><button class="ib press" data-size="1" aria-label="பெரியதாக்கு">${ic('_plus')}</button></div>`;
 
@@ -295,6 +318,9 @@ document.addEventListener('click',e=>{
   else if(has('voice'))voice();
   else if(has('share'))share();
   else if(has('step'))step(+d.step);
+  else if(has('getnew')){if(N)N.getNew(d.getnew)}
+  else if(has('later')){S.upd={...S.upd,later:Date.now()+3*DAY};save();again()}
+  else if(has('seek'))seek(true);
   else if(has('ttsset')){shut();N&&N.voices()}
   else if(has('count')){
     const n=+d.count,v=b.querySelector('.v');let c=+v.textContent;c=c>=n?0:c+1;v.textContent=c;
@@ -307,3 +333,4 @@ window.insets=(t,b)=>{root.style.setProperty('--top',t+'px');root.style.setPrope
 look();
 if(!S.met)stack=[{k:'hello'}];
 {const v=cur();SCREENS[v.k](v);tabs.classList.toggle('off',v.k=='hello');paintTabs()}
+seek();document.addEventListener('visibilitychange',()=>document.hidden||seek());

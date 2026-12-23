@@ -35,6 +35,7 @@ public final class MainActivity extends Activity {
         s.setDomStorageEnabled(true);          // favourites and choices
         s.setAllowFileAccess(false);
         s.setAllowContentAccess(false);
+        s.setBlockNetworkLoads(true);          // the screens themselves never go online
         s.setTextZoom(100);                    // the app has its own text size and grandma mode
         web.setOnLongClickListener(v->true);
         web.setHapticFeedbackEnabled(false);
@@ -128,6 +129,29 @@ public final class MainActivity extends Activity {
         @JavascriptInterface public void buzz(int ms){
             Vibrator v=getSystemService(Vibrator.class);
             if(v!=null&&v.hasVibrator())v.vibrate(VibrationEffect.createOneShot(Math.max(1,Math.min(ms,100)),VibrationEffect.DEFAULT_AMPLITUDE));
+        }
+        /** Asks GitHub which release is newest. /latest redirects to /tag/v1.2.3, so nothing is downloaded or sent. */
+        @JavascriptInterface public void newest(){new Thread(()->{
+            String found="";
+            try{
+                java.net.HttpURLConnection c=(java.net.HttpURLConnection)new java.net.URL(getString(R.string.releases)+"/latest").openConnection();
+                c.setInstanceFollowRedirects(false);c.setRequestMethod("HEAD");c.setConnectTimeout(8000);c.setReadTimeout(8000);
+                c.setRequestProperty("User-Agent","Munajat");
+                String to=c.getHeaderField("Location");c.disconnect();
+                java.util.regex.Matcher m=java.util.regex.Pattern.compile("/releases/tag/v(\\d+\\.\\d+\\.\\d+)$").matcher(to==null?"":to);
+                if(m.find())found=m.group(1);
+                else if(to!=null&&to.endsWith("/releases"))found="0.0.0";   // reached GitHub, nothing released yet
+            }catch(Exception e){/* offline: the app tries again another day */}
+            js("window.newestIs&&newestIs('"+found+"')");
+        }).start();}
+        /** Hands the new APK to the browser; Android then asks before installing it. */
+        @JavascriptInterface public void getNew(String v){
+            if(!v.matches("\\d+\\.\\d+\\.\\d+"))return;
+            String url=getString(R.string.releases)+"/download/v"+v+"/Munajat-"+v+".apk";
+            runOnUiThread(()->{
+                try{startActivity(new Intent(Intent.ACTION_VIEW,android.net.Uri.parse(url)));}
+                catch(android.content.ActivityNotFoundException e){js("noBrowser()");}
+            });
         }
         /** Keeps the screen on while a dua is open. */
         @JavascriptInterface public void awake(boolean on){runOnUiThread(()->{

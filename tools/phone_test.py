@@ -18,7 +18,13 @@ def tap(text,tries=8):
     open(f'{OUT}/stuck.xml','w').write(dump());pic('stuck');raise SystemExit(f'could not find {text}')
 print(adb('install','-r',APK).decode());adb('logcat','-c');time.sleep(20)
 adb('shell','am','start','-W','-n',PK+'/.MainActivity');time.sleep(8);'isn' in dump() and tap('Close app',1) if "isn't responding" in dump() else None;pic('1-hello')
-tap('எனக்காக');pic('2-home')
+tap('எனக்காக')
+# the debug copy looks at another project's releases, so this proves the check works over a real connection
+for _ in range(15):
+    if 'புதிய பதிப்பு வந்துள்ளது' in dump(): break
+    time.sleep(2)
+else: pic('no-update-card');raise SystemExit('the new version card did not appear')
+pic('2-new-version');tap('பின்னர்');pic('2-home')
 tap('கவலை, மனஅழுத்தம்');pic('3-list')
 tap('அல்லாஹ்வே எனக்குப்');pic('4-reader')
 tap('பிடிக்கும்');adb('shell','input','swipe','900','1000','150','1000','180');pic('5-swiped')

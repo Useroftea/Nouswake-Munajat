@@ -107,7 +107,7 @@ hello(){
   <button class="big press" data-hello="0">${ic('lonely')}<span><b>எனக்காக</b><span class="en">முழுமையான திரை. Everything</span></span></button></div>`;
 },
 home(){
-  const gb=`<div class="brand"><h1>முனாஜாத்</h1><button class="granbtn press" data-gran aria-pressed="${S.gran}">${ic('oldage')}பாட்டி</button></div>`;
+  const gb=`<div class="brand"><h1>முனாஜாத்</h1><button class="granbtn press" data-gran aria-pressed="${S.gran}">${ic('oldage')}<span>பாட்டி</span></button></div>`;
   if(S.gran){
     const T=[['morning','காலை துஆ'],['evening','மாலை துஆ'],['sleep','உறங்கும் முன்'],['pain','உடல் வலி'],['sick','நோய்'],['anxiety','மனக் கவலை'],['afterprayer','தொழுகைக்குப் பின்'],['children','பிள்ளைகள்'],['repent','பாவமன்னிப்பு'],['oldage','முதுமையில்'],['food','உண்ணும்போது'],['travel','பயணம்'],['loss','இறந்தவருக்காக']];
     view.innerHTML=`<div class="scr">${gb}${hero()}<div class="wrap"><div class="tiles">

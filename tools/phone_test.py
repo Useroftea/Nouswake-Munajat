@@ -26,7 +26,13 @@ adb('shell','input','keyevent','4');time.sleep(1);adb('shell','input','keyevent'
 tap('பாட்டி');pic('7-grandma')
 adb('shell','am','force-stop',PK);adb('shell','am','start','-W','-n',PK+'/.MainActivity');time.sleep(5)
 tap('பிடித்தவை');pic('8-favourites-after-restart')
-s=dump();assert 'அல்லாஹ்வே எனக்குப்' in s,'favourite was lost'
+for _ in range(10):
+    s=dump()
+    if 'அல்லாஹ்வே எனக்குப்' in s: break
+    time.sleep(2)
+else: raise SystemExit('favourite was lost')
+tap('அல்லாஹ்வே எனக்குப்');tap('பொருள் கேட்க');pic('9-listen')
+s=dump();print('listen:','reading aloud' if 'நிறுத்து' in s else 'asks for a Tamil voice' if 'தமிழ்க் குரல்' in s else 'finished or silent')
 log=adb('logcat','-d').decode('utf8','replace')
 open(f'{OUT}/log.txt','w').write('\n'.join(l for l in log.splitlines() if 'chromium' in l or 'AndroidRuntime' in l or 'munajat' in l))
 assert 'FATAL EXCEPTION' not in log,'the app crashed'

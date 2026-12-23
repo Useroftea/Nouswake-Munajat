@@ -20,8 +20,9 @@ print(adb('install','-r',APK).decode());adb('logcat','-c');time.sleep(20)
 adb('shell','am','start','-W','-n',PK+'/.MainActivity');time.sleep(8);'isn' in dump() and tap('Close app',1) if "isn't responding" in dump() else None;pic('1-hello')
 tap('எனக்காக')
 # the debug copy looks at another project's releases, so this proves the check works over a real connection
-for _ in range(15):
+for k in range(30):
     if 'புதிய பதிப்பு வந்துள்ளது' in dump(): break
+    if k%10==9: adb('shell','input','keyevent','3');time.sleep(3);adb('shell','am','start','-W','-n',PK+'/.MainActivity')   # reopening asks again, for emulators that get online late
     time.sleep(2)
 else: pic('no-update-card');raise SystemExit('the new version card did not appear')
 pic('2-new-version');tap('பின்னர்');pic('2-home')
@@ -41,7 +42,7 @@ tap('அல்லாஹ்வே எனக்குப்');tap('பொருள
 s=dump();print('listen:','reading aloud' if 'நிறுத்து' in s else 'asks for a Tamil voice' if 'தமிழ்க் குரல்' in s else 'finished or silent')
 log=adb('logcat','-d').decode('utf8','replace')
 open(f'{OUT}/log.txt','w').write('\n'.join(l for l in log.splitlines() if 'chromium' in l or 'AndroidRuntime' in l or 'munajat' in l))
-assert 'FATAL EXCEPTION' not in log,'the app crashed'
+assert not re.search(r'FATAL EXCEPTION[^\n]*\n[^\n]*Process: '+re.escape(PK),log),'the app crashed'   # only this app, not the test tools
 bad=[l for l in log.splitlines() if 'Uncaught' in l and 'chromium' in l];assert not bad,bad
 assert adb('shell','pidof',PK).strip(),'the app is not running'
 if OWN:   # the release copy asks the app's own repository: whatever it answers, it must not blame the connection
